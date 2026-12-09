@@ -1,11 +1,5 @@
 Date,Business Name,Website,Emails,Verified Emails,Verification Status,Phone,Country,Status
 2026-08-13,Canadian Web Agencies,https://canadianwebagencies.com,recommendations@canadianwebagencies.com,,unverified,,,new
-2026-10-25,Design519,https://design519.com,"example@mail.com, info@design519.com",,unverified,,,new
-2026-10-25,Experts.ca,https://experts.ca,hello@experts.ca,,invalid,,,new
-2026-09-01,Pivot Creative Media,https://pivotcreativemedia.com,hello@pivotcreativemedia.com,hello@pivotcreativemedia.com,catch_all,,,emailed
 2026-08-30,RevenueBase | B2B Data Infrastructure to Grow Your Business,https://revenuebase.ai,sales@revenuebase.ai,sales@revenuebase.ai,catch_all,,,emailed
 2026-08-13,"Finding the best business, It's that easy - ThreeBestRated.ca",https://threebestrated.ca,"support@threebestrated.ca, press@threebestrated.com, reviews@threebestrated.ca","support@threebestrated.ca, reviews@threebestrated.ca, press@threebestrated.com",valid,,,emailed
-2026-08-17,True North Web Design,https://truenorthwebdesign.ca,info@truenorthwebdesign.ca,,unverified,416-797-3407,,new
-2026-08-15,Convex Studio,https://www.convexstudio.ca,info@convexstudio.ca,,invalid,1 (800) 949-1830,,new
-2026-09-01,Databending,https://www.databending.ca,hello@databending.ca,,invalid,,,new
-2026-10-25,"Windsor Web - Web Design, Development & AI Solutions",https://www.windsorweb.ca,windsorweb.ca@gmail.com,windsorweb.ca@gmail.com,valid,,,new
+2026-12-09,Nurawa Web Agency,https://www.nurawa.com,"info@nurawa.com, info@nurawa.ca",info@nurawa.com,catch_all,,,new
