@@ -9092,293 +9092,296 @@ Date,Business Name,Website,Emails,Verified Emails,Verification Status,Phone,Coun
 2026-11-09,bizebee,https://www.bizebee.ca,info@bizebee.ca,info@bizebee.ca,catch_all,(902) 430-9606,,emailed
 2026-11-09,Shortstop,https://shortstop.agency,"sam@shortstop.agency, peter@shortstop.agency, scouts@shortstop.agency, hello@shortstop.agency","sam@shortstop.agency, peter@shortstop.agency, scouts@shortstop.agency, hello@shortstop.agency",catch_all,+1 902 401 4267,,emailed
 2026-11-09,"Trampoline Branding - Marketing Agency | Halifax, NS, Canada",https://trampolinebranding.com,hello@trampolinebranding.com,hello@trampolinebranding.com,valid,902.429.8741,,emailed
-2026-11-09,Atlantic Ads,https://atlanticads.ca,hello@atlanticads.ca,hello@atlanticads.ca,valid,902 943 3483,,new
-2026-11-09,JGM Marketing,https://www.jgmmarketing.ca,"user@domain.com, julia@jgmmarketing.ca",julia@jgmmarketing.ca,valid,,,new
-2026-11-09,Shotover Creative,https://shotovercreative.co.nz,"jason@shotovercreative.co.nz, george@shotovercreative.co.nz, sophia@shotovercreative.co.nz, info@shotovercreative.co.nz, james@shotovercreative.co.nz","jason@shotovercreative.co.nz, george@shotovercreative.co.nz, sophia@shotovercreative.co.nz, info@shotovercreative.co.nz, james@shotovercreative.co.nz",valid,302 7299,,new
+2026-11-09,Atlantic Ads,https://atlanticads.ca,hello@atlanticads.ca,hello@atlanticads.ca,valid,902 943 3483,,emailed
+2026-11-09,JGM Marketing,https://www.jgmmarketing.ca,"user@domain.com, julia@jgmmarketing.ca",julia@jgmmarketing.ca,valid,,,emailed
+2026-11-09,Shotover Creative,https://shotovercreative.co.nz,"jason@shotovercreative.co.nz, george@shotovercreative.co.nz, sophia@shotovercreative.co.nz, info@shotovercreative.co.nz, james@shotovercreative.co.nz","jason@shotovercreative.co.nz, george@shotovercreative.co.nz, sophia@shotovercreative.co.nz, info@shotovercreative.co.nz, james@shotovercreative.co.nz",valid,302 7299,,emailed
 2026-11-09,The Abney Group,https://www.theabneygrp.com,"team@theabneygrp.com, john@company.com",,unverified,+1 (856) 720-0818,,new
-2026-11-09,BCC Interactive,https://www.bccinteractive.com,hey@bccinteractive.com,hey@bccinteractive.com,valid,(484) 390-0696,,new
-2026-11-09,Digital Marketing Agency for Small Business | Zonic Media,https://www.zonicllc.com,"you@business.com, contact@zonicllc.com",contact@zonicllc.com,catch_all,(302) 726-9736,,new
-2026-11-09,Kelly Website Design,https://www.kellywebsitedesign.com,info@kellywebsitedesign.com,info@kellywebsitedesign.com,valid,(215) 883-4264,,new
-2026-11-10,Premier Marketing,https://premiermarketingus.com,"info@premiermarketingus.com, example@email.com",info@premiermarketingus.com,catch_all,+1 (704) 368-3658,,new
-2026-11-10,ByteZero,https://bytezeroinc.com,contact@bytezeroinc.com,contact@bytezeroinc.com,catch_all,(469) 904-9906,,new
-2026-11-10,Holy Webs,https://holywebscharleston.com,"%20jeremy@holywebs.agency, jeremy@holywebs.agency","%20jeremy@holywebs.agency, jeremy@holywebs.agency",catch_all,843-642-8394,,new
-2026-11-10,Charleston SEO,https://charlestonseo.org,"hello@charlestonseo.org, john@yourbusiness.com",john@yourbusiness.com,catch_all,(843) 580-3048,,new
-2026-11-10,"Evolve Consulting SC | Sales and Marketing Strategy, Buildout, and Fractional Leadership",https://evolveconsultingsc.com,"lydia@evolveconsultingsc.com, no-reply@evolveconsultingsc.com","lydia@evolveconsultingsc.com, no-reply@evolveconsultingsc.com",catch_all,,,new
-2026-11-10,Surfside PPC,https://surfsideppc.com,corey@surfsideppc.com,corey@surfsideppc.com,catch_all,,,new
-2026-11-10,Charleston SEO Pros,https://charlestonseopros.com,lorenz@searchxpro.com,lorenz@searchxpro.com,valid,,,new
-2026-11-10,South City Public Relations,https://southcitypr.com,"ali@southcitypr.com, angel@southcitypr.com, holly@southcitypr.com, kelen@southcitypr.com, hello@southcitypr.com","ali@southcitypr.com, angel@southcitypr.com, holly@southcitypr.com, kelen@southcitypr.com, hello@southcitypr.com",valid,843.822.2252,,new
-2026-11-10,PALM SOCIAL,https://www.thepalm.social,"user@domain.com, thepalmsocialchs@gmail.com","user@domain.com, thepalmsocialchs@gmail.com",catch_all,,,new
-2026-11-10,Aligned Marketing,https://itsalignedmarketing.com,itsalignedmarketing@gmail.com,itsalignedmarketing@gmail.com,valid,,,new
-2026-11-10,Motivated Marketing,https://motivatedmarketing.com,info@motivatedmarketing.com,info@motivatedmarketing.com,catch_all,(843) 856-7322,,new
-2026-11-10,Matchstick Social Digital Media Agency,https://matchsticksocial.com,info@matchsticksocial.com,info@matchsticksocial.com,valid,(843) 631-6273,,new
-2026-11-10,aceArt GmbH,https://www.aceart.de,info@aceart.de,info@aceart.de,catch_all,2195538,,new
+2026-11-09,BCC Interactive,https://www.bccinteractive.com,hey@bccinteractive.com,hey@bccinteractive.com,valid,(484) 390-0696,,emailed
+2026-11-09,Digital Marketing Agency for Small Business | Zonic Media,https://www.zonicllc.com,"you@business.com, contact@zonicllc.com",contact@zonicllc.com,catch_all,(302) 726-9736,,emailed
+2026-11-09,Kelly Website Design,https://www.kellywebsitedesign.com,info@kellywebsitedesign.com,info@kellywebsitedesign.com,valid,(215) 883-4264,,emailed
+2026-11-10,Premier Marketing,https://premiermarketingus.com,"info@premiermarketingus.com, example@email.com",info@premiermarketingus.com,catch_all,+1 (704) 368-3658,,emailed
+2026-11-10,ByteZero,https://bytezeroinc.com,contact@bytezeroinc.com,contact@bytezeroinc.com,catch_all,(469) 904-9906,,emailed
+2026-11-10,Holy Webs,https://holywebscharleston.com,"%20jeremy@holywebs.agency, jeremy@holywebs.agency","%20jeremy@holywebs.agency, jeremy@holywebs.agency",catch_all,843-642-8394,,emailed
+2026-11-10,Charleston SEO,https://charlestonseo.org,"hello@charlestonseo.org, john@yourbusiness.com",john@yourbusiness.com,catch_all,(843) 580-3048,,emailed
+2026-11-10,"Evolve Consulting SC | Sales and Marketing Strategy, Buildout, and Fractional Leadership",https://evolveconsultingsc.com,"lydia@evolveconsultingsc.com, no-reply@evolveconsultingsc.com","lydia@evolveconsultingsc.com, no-reply@evolveconsultingsc.com",catch_all,,,emailed
+2026-11-10,Surfside PPC,https://surfsideppc.com,corey@surfsideppc.com,corey@surfsideppc.com,catch_all,,,emailed
+2026-11-10,Charleston SEO Pros,https://charlestonseopros.com,lorenz@searchxpro.com,lorenz@searchxpro.com,valid,,,emailed
+2026-11-10,South City Public Relations,https://southcitypr.com,"ali@southcitypr.com, angel@southcitypr.com, holly@southcitypr.com, kelen@southcitypr.com, hello@southcitypr.com","ali@southcitypr.com, angel@southcitypr.com, holly@southcitypr.com, kelen@southcitypr.com, hello@southcitypr.com",valid,843.822.2252,,emailed
+2026-11-10,PALM SOCIAL,https://www.thepalm.social,"user@domain.com, thepalmsocialchs@gmail.com","user@domain.com, thepalmsocialchs@gmail.com",catch_all,,,emailed
+2026-11-10,Aligned Marketing,https://itsalignedmarketing.com,itsalignedmarketing@gmail.com,itsalignedmarketing@gmail.com,valid,,,emailed
+2026-11-10,Motivated Marketing,https://motivatedmarketing.com,info@motivatedmarketing.com,info@motivatedmarketing.com,catch_all,(843) 856-7322,,emailed
+2026-11-10,Matchstick Social Digital Media Agency,https://matchsticksocial.com,info@matchsticksocial.com,info@matchsticksocial.com,valid,(843) 631-6273,,emailed
+2026-11-10,aceArt GmbH,https://www.aceart.de,info@aceart.de,info@aceart.de,catch_all,2195538,,emailed
 2026-11-10,KIss Marketing,https://www.kissmarketing.de,"name@ihrefirma.de, kontakt@kissmarketing.de",,unverified,7223287,,new
-2026-11-11,Rank on Google & AI on Autopilot | Sorank,https://www.sorank.com,"name@company.com, tu@companie.ro, anda@perusahaan.com, name@unternehmen.de, siz@sirketiniz.com, support@sorank.com, nome@empresa.com.br, you@company.com, moi+sorank@gmail.com, moi@gmail.com, vy@firma.cz, nome@azienda.it, thibault@sorank.com, du@foretag.se, jij@bedrijf.nl, ban@congty.com, deg@firma.no, nombre@empresa.com, vous@entreprise.com, dig@firma.dk, vy@kompaniya.com, vy@kompaniia.com, ty@firma.pl, te@ceg.hu","support@sorank.com, thibault@sorank.com",catch_all,,,new
+2026-11-11,Rank on Google & AI on Autopilot | Sorank,https://www.sorank.com,"name@company.com, tu@companie.ro, anda@perusahaan.com, name@unternehmen.de, siz@sirketiniz.com, support@sorank.com, nome@empresa.com.br, you@company.com, moi+sorank@gmail.com, moi@gmail.com, vy@firma.cz, nome@azienda.it, thibault@sorank.com, du@foretag.se, jij@bedrijf.nl, ban@congty.com, deg@firma.no, nombre@empresa.com, vous@entreprise.com, dig@firma.dk, vy@kompaniya.com, vy@kompaniia.com, ty@firma.pl, te@ceg.hu","support@sorank.com, thibault@sorank.com",catch_all,,,emailed
 2026-11-11,Digitalhound,https://www.digitalhound.co.uk,"hello@digitalhound.co.uk, jane@yourcompany.co.uk",,unverified,9302377,,new
 2026-11-11,The Lead Gen Company,https://www.theleadgencompany.co.uk,jane@acme.co.uk,,invalid,602 5592,,new
-2026-11-11,Qualified meetings with hard-to-reach buyers | throxy,https://throxy.com,"bergen@throxy.com, pablo@throxy.com, careers@throxy.com, arnau@throxy.com","bergen@throxy.com, pablo@throxy.com, careers@throxy.com, arnau@throxy.com",valid,,,new
+2026-11-11,Qualified meetings with hard-to-reach buyers | throxy,https://throxy.com,"bergen@throxy.com, pablo@throxy.com, careers@throxy.com, arnau@throxy.com","bergen@throxy.com, pablo@throxy.com, careers@throxy.com, arnau@throxy.com",valid,,,emailed
 2026-11-11,London Local News - London Business News & Blogs,https://www.londonlocalnews.co.uk,"editor@londonlocalnews.co.uk, adam@londonlocalnews.co.uk",,unverified,,,new
-2026-11-11,Deep - Creative Design Agency London,https://www.deep.co.uk,"talktous@deep.co.uk, internships@deep.co.uk","talktous@deep.co.uk, internships@deep.co.uk",valid,593 0555,,new
-2026-11-11,Deep Enrich,https://deepenrich.com,support@deepenrich.com,support@deepenrich.com,valid,1-978-310-5333,,new
-2026-11-11,Agency Echo,https://agencyecho.com.au,contact@agencyecho.com.au,contact@agencyecho.com.au,valid,,,new
-2026-11-11,HeyLead,https://heylead.com,"john@company.com, martin@heylead.com",martin@heylead.com,catch_all,,,new
-2026-11-11,Prospère Média,https://prosperemedia.ca,info@prosperemedia.ca,info@prosperemedia.ca,catch_all,,,new
-2026-11-11,Fortitude Sales Development,https://fortitudesalesdev.com,jfthibault@fortitudesalesdev.com,jfthibault@fortitudesalesdev.com,catch_all,,,new
-2026-11-11,PlanConversion,https://www.planconversion.com,sattari@planconversion.com,sattari@planconversion.com,catch_all,(438) 402-3340,,new
+2026-11-11,Deep - Creative Design Agency London,https://www.deep.co.uk,"talktous@deep.co.uk, internships@deep.co.uk","talktous@deep.co.uk, internships@deep.co.uk",valid,593 0555,,emailed
+2026-11-11,Deep Enrich,https://deepenrich.com,support@deepenrich.com,support@deepenrich.com,valid,1-978-310-5333,,emailed
+2026-11-11,Agency Echo,https://agencyecho.com.au,contact@agencyecho.com.au,contact@agencyecho.com.au,valid,,,emailed
+2026-11-11,HeyLead,https://heylead.com,"john@company.com, martin@heylead.com",martin@heylead.com,catch_all,,,emailed
+2026-11-11,Prospère Média,https://prosperemedia.ca,info@prosperemedia.ca,info@prosperemedia.ca,catch_all,,,emailed
+2026-11-11,Fortitude Sales Development,https://fortitudesalesdev.com,jfthibault@fortitudesalesdev.com,jfthibault@fortitudesalesdev.com,catch_all,,,emailed
+2026-11-11,PlanConversion,https://www.planconversion.com,sattari@planconversion.com,sattari@planconversion.com,catch_all,(438) 402-3340,,emailed
 2026-11-11,"Hyperloca: go local, anywhere",https://hyperloca.com,hello@hyperloca.com,,invalid,,,new
 2026-11-11,Elioplus,https://elioplus.com,info@elioplus.com,,unverified,,,new
 2026-11-12,"Vertigo6 Media â Creative Media Agency, Arnhem",https://vertigo6media.com,hello@vertigo6media.com,,unverified,,,new
 2026-11-12,Digital Marketing R US,https://digitalmarketingsrus.co.uk,info@digitalmarketingsrus.co.uk,,unverified,484 7799,,new
-2026-11-12,CTO Digital,https://ctodigital.co.uk,"support@ctodigital.co.uk, example@gmail.com",support@ctodigital.co.uk,valid,4416579,,new
-2026-11-12,Newton Fox BDS,https://newtonfoxbds.com,hello@newtonfoxbds.com,hello@newtonfoxbds.com,valid,204 3523,,new
-2026-11-12,Pearl Lemon,https://pearllemon.com,"me@deepakshukla.com, info@pearllemongroup.com, pm@pearllemon.com","me@deepakshukla.com, info@pearllemongroup.com, pm@pearllemon.com",catch_all,4420718,,new
+2026-11-12,CTO Digital,https://ctodigital.co.uk,"support@ctodigital.co.uk, example@gmail.com",support@ctodigital.co.uk,valid,4416579,,emailed
+2026-11-12,Newton Fox BDS,https://newtonfoxbds.com,hello@newtonfoxbds.com,hello@newtonfoxbds.com,valid,204 3523,,emailed
+2026-11-12,Pearl Lemon,https://pearllemon.com,"me@deepakshukla.com, info@pearllemongroup.com, pm@pearllemon.com","me@deepakshukla.com, info@pearllemongroup.com, pm@pearllemon.com",catch_all,4420718,,emailed
 2026-11-12,Appeal PR,https://www.appealpr.com,paul@appealpr.com,,unverified,,,new
 2026-11-12,Tailored PR that works,https://kendrapr.co.uk,jo-t7cqplhzw9i0_t+e8r4eawv2kqlyorp6uxhyvbu3mi5d@dsz.mnjcsfg,,invalid,910 2144,,new
-2026-11-12,Web Design Yorkshire by Feel Design,https://yorkshirewebdesign.com,info@feeldesign.co.uk,info@feeldesign.co.uk,valid,423 8607,,new
+2026-11-12,Web Design Yorkshire by Feel Design,https://yorkshirewebdesign.com,info@feeldesign.co.uk,info@feeldesign.co.uk,valid,423 8607,,emailed
 2026-11-12,"Website design consultants in Yorkshire | Websites for businesses and start-ups | Thirsk, Ripon, Harrogate & York",https://www.redkitewebsites.co.uk,info@redkiteit.co.uk,,invalid,765 3570,,new
 2026-11-12,IT Guru Solutions,https://www.itgurusolutions.in,"name@company.com, your@email.com, contact@itgurusolutions.in",,unverified,1 8595505547,,new
-2026-11-12,EHUB IT Web Solution,https://ehubitwebsolution.com,amit@ehub.co.in,amit@ehub.co.in,valid,,,new
-2026-11-12,Kompass,https://lb.kompass.com,"kompass@masri.com.lb, dpo@kompass.com",kompass@masri.com.lb,valid,,,new
-2026-11-12,Blackbird PPC,https://www.blackbirdppc.com,"hello@blackbirdppc.com, user@domain.com",hello@blackbirdppc.com,catch_all,,,new
-2026-11-12,SF Design Agencies,https://sfdesignagencies.com,hello@sfdesignagencies.com,hello@sfdesignagencies.com,catch_all,,,new
-2026-11-12,Nova Era Agency,https://novaeraagency.com,info@novaeraagency.com,info@novaeraagency.com,catch_all,,,new
+2026-11-12,EHUB IT Web Solution,https://ehubitwebsolution.com,amit@ehub.co.in,amit@ehub.co.in,valid,,,emailed
+2026-11-12,Kompass,https://lb.kompass.com,"kompass@masri.com.lb, dpo@kompass.com",kompass@masri.com.lb,valid,,,emailed
+2026-11-12,Blackbird PPC,https://www.blackbirdppc.com,"hello@blackbirdppc.com, user@domain.com",hello@blackbirdppc.com,catch_all,,,emailed
+2026-11-12,SF Design Agencies,https://sfdesignagencies.com,hello@sfdesignagencies.com,hello@sfdesignagencies.com,catch_all,,,emailed
+2026-11-12,Nova Era Agency,https://novaeraagency.com,info@novaeraagency.com,info@novaeraagency.com,catch_all,,,emailed
 2026-11-13,"Vynce Digital | Digital Marketing Agency for SEM, SEO, AI & Growth",https://vyncedigital.com,john@company.com,,unverified,+1 (307) 429-0002,,new
-2026-11-13,Cleveland Road,https://clevelandroad.com,"gtm@clevelandroad.com, you@email.com",gtm@clevelandroad.com,catch_all,(216) 502-1900,,new
-2026-11-13,Aberdeen Marketing Services – Strategic Growth Marketing Agency,https://www.aberdeenmarketingservices.co.uk,andrew@aberdeenmarketingservices.co.uk,andrew@aberdeenmarketingservices.co.uk,catch_all,800 999 1932,,new
+2026-11-13,Cleveland Road,https://clevelandroad.com,"gtm@clevelandroad.com, you@email.com",gtm@clevelandroad.com,catch_all,(216) 502-1900,,emailed
+2026-11-13,Aberdeen Marketing Services – Strategic Growth Marketing Agency,https://www.aberdeenmarketingservices.co.uk,andrew@aberdeenmarketingservices.co.uk,andrew@aberdeenmarketingservices.co.uk,catch_all,800 999 1932,,emailed
 2026-11-13,Aberdeen Marketing Agency - Websites & Local SEO,https://aberdeenmarketingagency.co.uk,"daniel@aberdeenmarketingagency.co.uk, jane@yourbusiness.co.uk",,unverified,940 0652,,new
-2026-11-13,Mearns & Gill,https://www.mearns-gill.com,info@mearns-gill.com,info@mearns-gill.com,catch_all,224 6463,,new
-2026-11-13,BEXION DESIGN STUDIO,https://www.bexiondesignstudio.co.uk,info@bexiondesigns.co.uk,info@bexiondesigns.co.uk,valid,,,new
-2026-11-13,Korero,https://www.korero.co.uk,hello@korero.co.uk,hello@korero.co.uk,catch_all,224 9000,,new
-2026-11-13,Think,https://thinkpr.co.uk,info@thinkpr.co.uk,info@thinkpr.co.uk,catch_all,224 6239,,new
-2026-11-13,Web Design Aberdeen | Digital Agency Aberdeen | UAC Studios,https://www.uacstudios.com,info@uacstudios.com,info@uacstudios.com,catch_all,,,new
+2026-11-13,Mearns & Gill,https://www.mearns-gill.com,info@mearns-gill.com,info@mearns-gill.com,catch_all,224 6463,,emailed
+2026-11-13,BEXION DESIGN STUDIO,https://www.bexiondesignstudio.co.uk,info@bexiondesigns.co.uk,info@bexiondesigns.co.uk,valid,,,emailed
+2026-11-13,Korero,https://www.korero.co.uk,hello@korero.co.uk,hello@korero.co.uk,catch_all,224 9000,,emailed
+2026-11-13,Think,https://thinkpr.co.uk,info@thinkpr.co.uk,info@thinkpr.co.uk,catch_all,224 6239,,emailed
+2026-11-13,Web Design Aberdeen | Digital Agency Aberdeen | UAC Studios,https://www.uacstudios.com,info@uacstudios.com,info@uacstudios.com,catch_all,,,emailed
 2026-11-13,Aberdeen Website Design,https://www.aberdeenwebsitedesign.net,hello@mediagorilla.co.uk,,invalid,224 5152,,new
 2026-11-13,LFI Creative,https://lficreative.com,standout@lficreative.com,,invalid,224 5888,,new
-2026-11-13,Creative Impact,https://www.creative-impact.co.uk,info@creative-impact.co.uk,info@creative-impact.co.uk,valid,224 4607,,new
+2026-11-13,Creative Impact,https://www.creative-impact.co.uk,info@creative-impact.co.uk,info@creative-impact.co.uk,valid,224 4607,,emailed
 2026-11-13,Silver Spider Media Ltd,https://silverspidermedia.com,"john@company.com, hello@silverspidermedia.co.uk",,unverified,700 1622,,new
-2026-11-13,Storm Website Design,https://www.stormwebsitedesign.com,"accounts@stormwebsitedesign.com, info@stormwebsitedesign.com","accounts@stormwebsitedesign.com, info@stormwebsitedesign.com",valid,224 3976,,new
-2026-11-14,Mind Storm,https://mind-storm.com,info@mind-storm.com,info@mind-storm.com,catch_all,646-3786,,new
-2026-11-14,Rubenstein PR,https://rubensteinpr.com,"info@rubensteinpr.com, %20info@rubensteinpr.com",info@rubensteinpr.com,valid,212.805.3000,,new
+2026-11-13,Storm Website Design,https://www.stormwebsitedesign.com,"accounts@stormwebsitedesign.com, info@stormwebsitedesign.com","accounts@stormwebsitedesign.com, info@stormwebsitedesign.com",valid,224 3976,,emailed
+2026-11-14,Mind Storm,https://mind-storm.com,info@mind-storm.com,info@mind-storm.com,catch_all,646-3786,,emailed
+2026-11-14,Rubenstein PR,https://rubensteinpr.com,"info@rubensteinpr.com, %20info@rubensteinpr.com",info@rubensteinpr.com,valid,212.805.3000,,emailed
 2026-11-14,Atlanta Local SEO Agency | AEO & GEO Services | EraBright,https://atlantaseo.agency,you@business.com,,invalid,(470) 851-4736,,new
-2026-11-14,UP Advertising,https://www.upatlanta.com,"veronica@upatlanta.com, alejandra@upatlanta.com, estefaniav@upatlanta.com, raquel@upatlanta.com, office@upatlanta.com, catalina@upatlanta.com","veronica@upatlanta.com, alejandra@upatlanta.com, estefaniav@upatlanta.com, raquel@upatlanta.com, office@upatlanta.com, catalina@upatlanta.com",catch_all,,,new
-2026-11-14,Atlanta Web Design | The Creative Momentum,https://www.thecreativemomentum.com,"hello@thecreativemomentum.com, careers@thecreativemomentum.com, quote@thecreativemomentum.com, sales@thecreativemomentum.com, social@thecreativemomentum.com, payments@thecreativemomentum.com, info@thecreativemomentum.com","hello@thecreativemomentum.com, careers@thecreativemomentum.com, quote@thecreativemomentum.com, social@thecreativemomentum.com, payments@thecreativemomentum.com, info@thecreativemomentum.com",valid,(469) 240-3913,,new
+2026-11-14,UP Advertising,https://www.upatlanta.com,"veronica@upatlanta.com, alejandra@upatlanta.com, estefaniav@upatlanta.com, raquel@upatlanta.com, office@upatlanta.com, catalina@upatlanta.com","veronica@upatlanta.com, alejandra@upatlanta.com, estefaniav@upatlanta.com, raquel@upatlanta.com, office@upatlanta.com, catalina@upatlanta.com",catch_all,,,emailed
+2026-11-14,Atlanta Web Design | The Creative Momentum,https://www.thecreativemomentum.com,"hello@thecreativemomentum.com, careers@thecreativemomentum.com, quote@thecreativemomentum.com, sales@thecreativemomentum.com, social@thecreativemomentum.com, payments@thecreativemomentum.com, info@thecreativemomentum.com","hello@thecreativemomentum.com, careers@thecreativemomentum.com, quote@thecreativemomentum.com, social@thecreativemomentum.com, payments@thecreativemomentum.com, info@thecreativemomentum.com",valid,(469) 240-3913,,emailed
 2026-11-14,Award-Winning Creative Design & Marketing Agency | Web Design Village,https://webdesignvillage.com,"support@webdesignvillage.com, info@webdesignvillage.com",,invalid,(888) 315-1660,,new
-2026-11-14,Vigour Graphics Toowoomba - Regional & Rural Website & Graphic Design,https://vigourgraphics.com.au,"info@vigourgraphics.com.au, design@vigourgraphics.com.au","info@vigourgraphics.com.au, design@vigourgraphics.com.au",catch_all,350 0417,,new
-2026-11-14,Gordon Digital,https://gordondigital.com.au,hello@gordondigital.com.au,hello@gordondigital.com.au,catch_all,,,new
-2026-11-14,Better Marketing Results,https://bettermarketingresults.com.au,"info@bettermarketingresults.com.au, tom@bettermarketingresults.com.au","info@bettermarketingresults.com.au, tom@bettermarketingresults.com.au",valid,,,new
+2026-11-14,Vigour Graphics Toowoomba - Regional & Rural Website & Graphic Design,https://vigourgraphics.com.au,"info@vigourgraphics.com.au, design@vigourgraphics.com.au","info@vigourgraphics.com.au, design@vigourgraphics.com.au",catch_all,350 0417,,emailed
+2026-11-14,Gordon Digital,https://gordondigital.com.au,hello@gordondigital.com.au,hello@gordondigital.com.au,catch_all,,,emailed
+2026-11-14,Better Marketing Results,https://bettermarketingresults.com.au,"info@bettermarketingresults.com.au, tom@bettermarketingresults.com.au","info@bettermarketingresults.com.au, tom@bettermarketingresults.com.au",valid,,,emailed
 2026-11-14,The SEO Group | The SEO Expert for Small Businesses in Toowoomba,https://www.theseogroup.com.au,mymail@mailservice.com,,unverified,(555) 555-5555,,new
-2026-11-14,Better Your Business Consulting,https://betteryourbusiness.com.au,"gail@visibilitycollective.com.au, admin@betteryourbusiness.com.au","gail@visibilitycollective.com.au, admin@betteryourbusiness.com.au",catch_all,600 9916,,new
-2026-11-14,Social Media Management Toowoomba | KC Strategic Media Services,https://kcsms.com.au,hello@kcsms.com.au,hello@kcsms.com.au,catch_all,,,new
+2026-11-14,Better Your Business Consulting,https://betteryourbusiness.com.au,"gail@visibilitycollective.com.au, admin@betteryourbusiness.com.au","gail@visibilitycollective.com.au, admin@betteryourbusiness.com.au",catch_all,600 9916,,emailed
+2026-11-14,Social Media Management Toowoomba | KC Strategic Media Services,https://kcsms.com.au,hello@kcsms.com.au,hello@kcsms.com.au,catch_all,,,emailed
 2026-11-14,Amplify You,https://www.amplifyyou.com.au,"marketing@ampyou.com.au, sarah@amplifyyou.com.au",,invalid,,,new
-2026-11-14,Attention Experts,https://attentionexperts.com,info@attentionexperts.com,info@attentionexperts.com,catch_all,,,new
+2026-11-14,Attention Experts,https://attentionexperts.com,info@attentionexperts.com,info@attentionexperts.com,catch_all,,,emailed
 2026-11-14,Rotten Tomatoes,https://www.rottentomatoes.com,"username@email.com, user@email.com",,unverified,,,new
 2026-11-14,KMPH,https://kmph.com,"eprowe@sbgtv.com, tstemmler@sbgtv.com, sdomozyc@sbgi.net, advertising-eprowe@sbgtv.com, kmphclosedcaption@kmph.com, comments@sbgi.net, comments-fresnoprogramming@sbgtv.com, comments-comments@sbgi.net, advertising@sbgtv.com, sports-newsdesk@kmph.com, desk-newsdesk@kmph.com, fresnoprogramming@sbgtv.com, director-tstemmler@sbgtv.com, newsdesk@kmph.com, childrenstv@sbgtv.com, contentsales@sbgtv.com, webmaster-newsdesk@kmph.com",,invalid,,,new
 2026-11-14,ABC30 Fresno,https://abc30.com,kfsnwebmaster@email.disney.com,,unverified,,,new
 2026-11-15,"Agência de marketing digital expert em vendas, tráfego e SEO",https://highsales.digital,joao@email.com,,unverified,7403657627,,new
 2026-11-15,The Motley Fool,https://www.fool.com,"adinquiries@fool.com, pr@fool.com, help@fool.com",,invalid,995  -  2026,,new
-2026-11-15,StockAnalysis.com,https://stockanalysis.com,"contact@stockanalysis.com, support@stockanalysis.com","contact@stockanalysis.com, support@stockanalysis.com",catch_all,,,new
+2026-11-15,StockAnalysis.com,https://stockanalysis.com,"contact@stockanalysis.com, support@stockanalysis.com","contact@stockanalysis.com, support@stockanalysis.com",catch_all,,,emailed
 2026-11-15,Michael Evans Media,https://michaelevansmedia.com.au,michael@michaelevansmedia.com.au,,unverified,,,new
-2026-11-15,"Digital Marketing Agency in India | SEO, Web Development & PPC | biztalbox",https://biztalbox.com,"info@biztalbox.com, example@gmail.com",info@biztalbox.com,catch_all,1 9485699709,,new
-2026-11-15,Artificial Intelligence News & Cryptocurrency News: Latest Trends | Analytics Insight,https://www.analyticsinsight.net,"antara.b@analyticsinsight.net, murali.y@analyticsinsight.net, aishwarya.v@analyticsinsight.net, arundhati@analyticsinsight.net, analyticsinsight@analyticsinsight.net, pardeep95sharma@gmail.com, ashishsukhadeve@analyticsinsight.net, manisha@analyticsinsight.net, submissions@analyticsinsight.net, kelvinmunene@analyticsinsight.net, srivastava@analyticsinsight.net, info@analyticsinsight.net, soham@analyticsinsight.net, akshita.p@analyticsinsight.net, poulami@analyticsinsight.net, simran.m@analyticsinsight.net, somatirtha.p@analyticsinsight.net, santhosh.k@analyticsinsight.net, kagame918@gmail.com, press@analyticsinsight.net, humpy.a@analyticsinsight.net, hr@analyticsinsight.net, achu.k@analyticsinsight.net","antara.b@analyticsinsight.net, murali.y@analyticsinsight.net, aishwarya.v@analyticsinsight.net, analyticsinsight@analyticsinsight.net, ashishsukhadeve@analyticsinsight.net, manisha@analyticsinsight.net, submissions@analyticsinsight.net, srivastava@analyticsinsight.net, info@analyticsinsight.net, soham@analyticsinsight.net, akshita.p@analyticsinsight.net, poulami@analyticsinsight.net, simran.m@analyticsinsight.net, somatirtha.p@analyticsinsight.net, santhosh.k@analyticsinsight.net, press@analyticsinsight.net, humpy.a@analyticsinsight.net, hr@analyticsinsight.net, achu.k@analyticsinsight.net, pardeep95sharma@gmail.com, kagame918@gmail.com",valid,,,new
-2026-11-15,Phoenix Forge Consulting,http://phoenixforgeconsulting.com,mohit.bisht@phoenixforgeconsulting.com,mohit.bisht@phoenixforgeconsulting.com,valid,,,new
+2026-11-15,"Digital Marketing Agency in India | SEO, Web Development & PPC | biztalbox",https://biztalbox.com,"info@biztalbox.com, example@gmail.com",info@biztalbox.com,catch_all,1 9485699709,,emailed
+2026-11-15,Artificial Intelligence News & Cryptocurrency News: Latest Trends | Analytics Insight,https://www.analyticsinsight.net,"antara.b@analyticsinsight.net, murali.y@analyticsinsight.net, aishwarya.v@analyticsinsight.net, arundhati@analyticsinsight.net, analyticsinsight@analyticsinsight.net, pardeep95sharma@gmail.com, ashishsukhadeve@analyticsinsight.net, manisha@analyticsinsight.net, submissions@analyticsinsight.net, kelvinmunene@analyticsinsight.net, srivastava@analyticsinsight.net, info@analyticsinsight.net, soham@analyticsinsight.net, akshita.p@analyticsinsight.net, poulami@analyticsinsight.net, simran.m@analyticsinsight.net, somatirtha.p@analyticsinsight.net, santhosh.k@analyticsinsight.net, kagame918@gmail.com, press@analyticsinsight.net, humpy.a@analyticsinsight.net, hr@analyticsinsight.net, achu.k@analyticsinsight.net","antara.b@analyticsinsight.net, murali.y@analyticsinsight.net, aishwarya.v@analyticsinsight.net, analyticsinsight@analyticsinsight.net, ashishsukhadeve@analyticsinsight.net, manisha@analyticsinsight.net, submissions@analyticsinsight.net, srivastava@analyticsinsight.net, info@analyticsinsight.net, soham@analyticsinsight.net, akshita.p@analyticsinsight.net, poulami@analyticsinsight.net, simran.m@analyticsinsight.net, somatirtha.p@analyticsinsight.net, santhosh.k@analyticsinsight.net, press@analyticsinsight.net, humpy.a@analyticsinsight.net, hr@analyticsinsight.net, achu.k@analyticsinsight.net, pardeep95sharma@gmail.com, kagame918@gmail.com",valid,,,emailed
+2026-11-15,Phoenix Forge Consulting,http://phoenixforgeconsulting.com,mohit.bisht@phoenixforgeconsulting.com,mohit.bisht@phoenixforgeconsulting.com,valid,,,emailed
 2026-11-15,Web Designs Rockhampton,http://www.webdesignsrockhampton.com.au,wendy@webdesignsrockhampton.com.au,,unverified,,,new
 2026-11-15,Mulbra Media,https://mulbramedia.com.au,mulbra.media@outlook.com,,unverified,,,new
-2026-11-15,"Acutt-Designs Rockhampton, Queensland - Professional Web Developer, Graphic Design, eCommerce Web sites, Supplying Secure, Dedicated Linux Web Hosting Servers",http://www.acutt-designs.com.au,larsenslifts@gmail.com,larsenslifts@gmail.com,valid,,,new
+2026-11-15,"Acutt-Designs Rockhampton, Queensland - Professional Web Developer, Graphic Design, eCommerce Web sites, Supplying Secure, Dedicated Linux Web Hosting Servers",http://www.acutt-designs.com.au,larsenslifts@gmail.com,larsenslifts@gmail.com,valid,,,emailed
 2026-11-15,Reason8,https://www.reason8agency.co.uk,"you@company.co.uk, hello@reason8agency.co.uk",,unverified,455 3606,,new
 2026-11-15,Essex Interactive,https://www.essexinteractive.co.uk,info@essexinteractive.co.uk,,invalid,551 5969,,new
-2026-11-15,THE CRO AGENCY,https://www.thecroagency.co.uk,"will.ruston@thecroagency.co.uk, user@domain.com",will.ruston@thecroagency.co.uk,catch_all,6951540,,new
+2026-11-15,THE CRO AGENCY,https://www.thecroagency.co.uk,"will.ruston@thecroagency.co.uk, user@domain.com",will.ruston@thecroagency.co.uk,catch_all,6951540,,emailed
 2026-11-15,VV Design,https://vvdesign.co.uk,hello@vvdesign.co.uk,,unverified,491 2408,,new
 2026-11-15,CurrantWeb,https://currantweb.co.uk,info@currantweb.co.uk,,unverified,,,new
-2026-11-15,ADAO,https://web-design-coventry.co.uk,"sales@adao.co.uk, support@adao.co.uk, info@adao.co.uk","sales@adao.co.uk, support@adao.co.uk, info@adao.co.uk",catch_all,788 2200,,new
+2026-11-15,ADAO,https://web-design-coventry.co.uk,"sales@adao.co.uk, support@adao.co.uk, info@adao.co.uk","sales@adao.co.uk, support@adao.co.uk, info@adao.co.uk",catch_all,788 2200,,emailed
 2026-11-15,Coventry Web Solutions,https://www.coventrywebsolutions.co.uk,"preetraj@outlook.com, info@coventrywebsolutions.co.uk",,unverified,,,new
 2026-11-15,Quadarc,https://www.quadarc.com,hello@quadarc.com,,unverified,,,new
 2026-11-15,Codingclave Development LLP,https://codingclave.com,"you@email.com, hello@codingclave.com",,unverified,771 8474,,new
-2026-11-15,Top Software Development Companies & Software Developers - November 2026,https://topsoftwarecompanies.co,"info@hyperlinkinfosystem.com, sales@imobdevtech.com, team@topsoftwarecompanies.co, contact@dcslsoftware.com, sales@tablexi.com","info@hyperlinkinfosystem.com, contact@dcslsoftware.com, sales@tablexi.com",valid,+13097914105,,new
-2026-11-15,MMJ Real Estate,https://www.mmj.com.au,"james.ianni@mmj.com.au, sam.vescio@mmj.com.au, charles.hegyi@mmj.com.au, ben.spiteri@mmj.com.au, kayla.mcmahon@mmj.com.au, info@mmj.com.au, kristie.beedie@mmj.com.au, michael.degori@mmj.com.au, daniel.hastings@mmj.com.au, mmjnorth@mmj.com.au, greg.ellul@mmj.com.au, cooper.reed@mmj.com.au, andrew.heard@mmj.com.au, meagan.brown@mmj.com.au, troy.phipps@mmj.com.au, paige.kotamanidis@mmj.com.au, tiana.mcgrath@mmj.com.au","james.ianni@mmj.com.au, sam.vescio@mmj.com.au, charles.hegyi@mmj.com.au, ben.spiteri@mmj.com.au, kayla.mcmahon@mmj.com.au, info@mmj.com.au, kristie.beedie@mmj.com.au, michael.degori@mmj.com.au, daniel.hastings@mmj.com.au, mmjnorth@mmj.com.au, greg.ellul@mmj.com.au, cooper.reed@mmj.com.au, andrew.heard@mmj.com.au, meagan.brown@mmj.com.au, troy.phipps@mmj.com.au, paige.kotamanidis@mmj.com.au, tiana.mcgrath@mmj.com.au",catch_all,,,new
-2026-11-16,"Adresses, téléphone et horaires des entreprises | Annuaire Montreally",https://montreally.com,"allo@montreally.com, copyright@montreally.com",allo@montreally.com,valid,,,new
-2026-11-16,Digital marketing agency in the Netherlands | Game-changers,https://www.game-changers.com,hello@game-changers.com,hello@game-changers.com,valid,6214262,,new
+2026-11-15,Top Software Development Companies & Software Developers - November 2026,https://topsoftwarecompanies.co,"info@hyperlinkinfosystem.com, sales@imobdevtech.com, team@topsoftwarecompanies.co, contact@dcslsoftware.com, sales@tablexi.com","info@hyperlinkinfosystem.com, contact@dcslsoftware.com, sales@tablexi.com",valid,+13097914105,,emailed
+2026-11-15,MMJ Real Estate,https://www.mmj.com.au,"james.ianni@mmj.com.au, sam.vescio@mmj.com.au, charles.hegyi@mmj.com.au, ben.spiteri@mmj.com.au, kayla.mcmahon@mmj.com.au, info@mmj.com.au, kristie.beedie@mmj.com.au, michael.degori@mmj.com.au, daniel.hastings@mmj.com.au, mmjnorth@mmj.com.au, greg.ellul@mmj.com.au, cooper.reed@mmj.com.au, andrew.heard@mmj.com.au, meagan.brown@mmj.com.au, troy.phipps@mmj.com.au, paige.kotamanidis@mmj.com.au, tiana.mcgrath@mmj.com.au","james.ianni@mmj.com.au, sam.vescio@mmj.com.au, charles.hegyi@mmj.com.au, ben.spiteri@mmj.com.au, kayla.mcmahon@mmj.com.au, info@mmj.com.au, kristie.beedie@mmj.com.au, michael.degori@mmj.com.au, daniel.hastings@mmj.com.au, mmjnorth@mmj.com.au, greg.ellul@mmj.com.au, cooper.reed@mmj.com.au, andrew.heard@mmj.com.au, meagan.brown@mmj.com.au, troy.phipps@mmj.com.au, paige.kotamanidis@mmj.com.au, tiana.mcgrath@mmj.com.au",catch_all,,,emailed
+2026-11-16,"Adresses, téléphone et horaires des entreprises | Annuaire Montreally",https://montreally.com,"allo@montreally.com, copyright@montreally.com",allo@montreally.com,valid,,,emailed
+2026-11-16,Digital marketing agency in the Netherlands | Game-changers,https://www.game-changers.com,hello@game-changers.com,hello@game-changers.com,valid,6214262,,emailed
 2026-11-16,Digital Markz,https://www.digitalmarkz.com,contactus@digitalmarkz.com,,invalid,9990773,,new
-2026-11-16,Zalm Partners,https://www.zalmpartners.nl,info@zalmpartners.nl,info@zalmpartners.nl,valid,9303293,,new
-2026-11-16,"Branding, Web & AI Search Agency | Europe & Global | UnFoldMart",https://www.unfoldmart.com,"connect@unfoldmart.com, name@company.com, you@company.com, name@unternehmen.de",connect@unfoldmart.com,catch_all,,,new
-2026-11-16,KRB Communicatie,https://www.krbcommunicatie.nl,contact@krbcommunicatie.nl,contact@krbcommunicatie.nl,valid,342 4034,,new
-2026-11-16,Appfront â Jouw partner in AI-gedreven digitale oplossingen,https://appfront.nl,"naam@bedrijf.nl, info@appfront.nl, fabian.vandijk@appfront.nl, martijn.oele@appfront.nl, mies.brons@appfront.nl","info@appfront.nl, fabian.vandijk@appfront.nl, martijn.oele@appfront.nl, mies.brons@appfront.nl",catch_all,,,new
+2026-11-16,Zalm Partners,https://www.zalmpartners.nl,info@zalmpartners.nl,info@zalmpartners.nl,valid,9303293,,emailed
+2026-11-16,"Branding, Web & AI Search Agency | Europe & Global | UnFoldMart",https://www.unfoldmart.com,"connect@unfoldmart.com, name@company.com, you@company.com, name@unternehmen.de",connect@unfoldmart.com,catch_all,,,emailed
+2026-11-16,KRB Communicatie,https://www.krbcommunicatie.nl,contact@krbcommunicatie.nl,contact@krbcommunicatie.nl,valid,342 4034,,emailed
+2026-11-16,Appfront â Jouw partner in AI-gedreven digitale oplossingen,https://appfront.nl,"naam@bedrijf.nl, info@appfront.nl, fabian.vandijk@appfront.nl, martijn.oele@appfront.nl, mies.brons@appfront.nl","info@appfront.nl, fabian.vandijk@appfront.nl, martijn.oele@appfront.nl, mies.brons@appfront.nl",catch_all,,,emailed
 2026-11-16,AgencyPerfect,https://agencyperfect.com,info@agencyperfect.com,,invalid,,,new
-2026-11-16,Rewathi.com,https://www.rewathi.com,"you@company.com, sales@rewathi.com",sales@rewathi.com,valid,1-7092662410,,new
+2026-11-16,Rewathi.com,https://www.rewathi.com,"you@company.com, sales@rewathi.com",sales@rewathi.com,valid,1-7092662410,,emailed
 2026-11-16,Tkist Digital,https://tkistdigital.com,"hello@tkistdigital.com, jane@company.com",,unverified,,,new
-2026-11-17,Victoria del Pino,https://www.victoriadelpino.com,me@victoriadelpino.com,me@victoriadelpino.com,catch_all,,,new
-2026-11-17,SBAH Digital - Cairns and FNQ's Trusted SEO and Marketing Agency,https://sbahdigital.com.au,hello@sbahdigital.com.au,hello@sbahdigital.com.au,catch_all,,,new
-2026-11-17,Cairns SEO Services,https://cairnsseo.com,info@cairnsseo.com,info@cairnsseo.com,catch_all,757 6896,,new
-2026-11-17,Local SEO Specialist: Expert Local SEO Services Australia,https://localseospecialist.com.au,caleb@localseospecialist.com.au,caleb@localseospecialist.com.au,catch_all,,,new
-2026-11-17,RJ New Designs,https://www.rjnewdesigns.com,richard@rjnewdesigns.com,richard@rjnewdesigns.com,catch_all,,,new
-2026-11-17,"Website Design Cairns | Fast, High-Converting Sites",https://mahiweb.com.au,"jack@sparrow.com.au, info@mahiweb.com, hello@noora.studio, jack@sparrow.com",jack@sparrow.com.au,catch_all,,,new
-2026-11-17,Top PR & Media Relations Firm San Diego | CIM Inc PR Agency,https://cimincorporated.com,"cim@cimincorporated.comaddress, cim@cimincorporated.com",cim@cimincorporated.com,valid,858-467-7990,,new
-2026-11-18,Adwebvertising,https://adwebvertising.com,support@adwebvertising.com,support@adwebvertising.com,valid,(832) 221-8349,,new
-2026-11-18,"Salesforge | Forge Pipeline With Unlimited LinkedIn, Email & AI SDR Outreach",https://www.salesforge.ai,hey@salesforge.ai,hey@salesforge.ai,catch_all,,,new
-2026-11-19,90five,https://90five.com,"london@90five.com, newyork@90five.com","london@90five.com, newyork@90five.com",valid,,,new
-2026-11-19,Growth Hawaii,https://growthhawaii.com,aloha@growthhawaii.com,aloha@growthhawaii.com,catch_all,(808) 272-1662,,new
+2026-11-17,Victoria del Pino,https://www.victoriadelpino.com,me@victoriadelpino.com,me@victoriadelpino.com,catch_all,,,emailed
+2026-11-17,SBAH Digital - Cairns and FNQ's Trusted SEO and Marketing Agency,https://sbahdigital.com.au,hello@sbahdigital.com.au,hello@sbahdigital.com.au,catch_all,,,emailed
+2026-11-17,Cairns SEO Services,https://cairnsseo.com,info@cairnsseo.com,info@cairnsseo.com,catch_all,757 6896,,emailed
+2026-11-17,Local SEO Specialist: Expert Local SEO Services Australia,https://localseospecialist.com.au,caleb@localseospecialist.com.au,caleb@localseospecialist.com.au,catch_all,,,emailed
+2026-11-17,RJ New Designs,https://www.rjnewdesigns.com,richard@rjnewdesigns.com,richard@rjnewdesigns.com,catch_all,,,emailed
+2026-11-17,"Website Design Cairns | Fast, High-Converting Sites",https://mahiweb.com.au,"jack@sparrow.com.au, info@mahiweb.com, hello@noora.studio, jack@sparrow.com",jack@sparrow.com.au,catch_all,,,emailed
+2026-11-17,Top PR & Media Relations Firm San Diego | CIM Inc PR Agency,https://cimincorporated.com,"cim@cimincorporated.comaddress, cim@cimincorporated.com",cim@cimincorporated.com,valid,858-467-7990,,emailed
+2026-11-18,Adwebvertising,https://adwebvertising.com,support@adwebvertising.com,support@adwebvertising.com,valid,(832) 221-8349,,emailed
+2026-11-18,"Salesforge | Forge Pipeline With Unlimited LinkedIn, Email & AI SDR Outreach",https://www.salesforge.ai,hey@salesforge.ai,hey@salesforge.ai,catch_all,,,emailed
+2026-11-19,90five,https://90five.com,"london@90five.com, newyork@90five.com","london@90five.com, newyork@90five.com",valid,,,emailed
+2026-11-19,Growth Hawaii,https://growthhawaii.com,aloha@growthhawaii.com,aloha@growthhawaii.com,catch_all,(808) 272-1662,,emailed
 2026-11-19,LeadCompliant,https://leadcompliant.com,"support@leadcompliant.com, team@leadcompliant.com",,unverified,,,new
-2026-11-19,Los Angeles Digital Marketing Agency,https://www.tackmedia.com,"info@tackmedia.com, hello@tackmedia.com","info@tackmedia.com, hello@tackmedia.com",catch_all,310-620-1141,,new
-2026-11-19,B2B Boston,https://www.b2bboston.com,mg@brandadvertisers.com,mg@brandadvertisers.com,catch_all,617-398-0090,,new
-2026-11-19,Pirozzolo Company Public Relations,https://pirozzolo.com,"magazine@globe.com, ick@pirozzolo.com, katie.johnston@globe.com, books@globe.com, powerplay@globe.com, info@pirozzolo.com, example@email.com","magazine@globe.com, katie.johnston@globe.com, books@globe.com, powerplay@globe.com",valid,617-959-4613,,new
+2026-11-19,Los Angeles Digital Marketing Agency,https://www.tackmedia.com,"info@tackmedia.com, hello@tackmedia.com","info@tackmedia.com, hello@tackmedia.com",catch_all,310-620-1141,,emailed
+2026-11-19,B2B Boston,https://www.b2bboston.com,mg@brandadvertisers.com,mg@brandadvertisers.com,catch_all,617-398-0090,,emailed
+2026-11-19,Pirozzolo Company Public Relations,https://pirozzolo.com,"magazine@globe.com, ick@pirozzolo.com, katie.johnston@globe.com, books@globe.com, powerplay@globe.com, info@pirozzolo.com, example@email.com","magazine@globe.com, katie.johnston@globe.com, books@globe.com, powerplay@globe.com",valid,617-959-4613,,emailed
 2026-11-19,"Boston PR, Crisis Communications & Public Relations - Denterlein",https://www.denterlein.com,"geri@denterlein.com, dpisciotta@denterlein.com, info@denterlein.com, jreilly@denterlein.com",,unverified,617-306- 2105,,new
-2026-11-19,Re:Shark,https://www.reshark.dev,"accounts@reshark.io, support@reshark.io, name@company.com, jan@noorderlijn.example, sales@retourflow.example","accounts@reshark.io, support@reshark.io",catch_all,8815208,,new
+2026-11-19,Re:Shark,https://www.reshark.dev,"accounts@reshark.io, support@reshark.io, name@company.com, jan@noorderlijn.example, sales@retourflow.example","accounts@reshark.io, support@reshark.io",catch_all,8815208,,emailed
 2026-11-20,TOUD,https://toud.eu,"inspire@toud.eu, inspire@toud.ro",,unverified,,,new
-2026-11-20,WebDelft,https://webdelft.com,info@webdelft.nl,info@webdelft.nl,valid,,,new
-2026-11-20,Lava,https://lava.nl,"lars@lava.nl, info@lava.nl, internships@lava.nl, pr@lava.nl, frank@lava.nl, jobs@lava.nl, hey@lava.nl","info@lava.nl, internships@lava.nl, pr@lava.nl, frank@lava.nl, jobs@lava.nl, hey@lava.nl",valid,,,new
-2026-11-20,Fabrique - Strategic digital design,https://www.fabrique.nl,info@fabrique.nl,info@fabrique.nl,catch_all,,,new
-2026-11-20,Snappy Techs,https://snappytechs.com,"techs@snappytechs.com, charles@snappytechs.com, accounting@snappytechs.com","charles@snappytechs.com, accounting@snappytechs.com",valid,613-606-8881,,new
-2026-11-20,Metro Property Management,https://metropropertymanagement.ca,"pcurran@metropropertymanagement.ca, rent@metropropertymanagement.ca, andrewfix5@metropropertymanagement.ca, keeley@metropropertymanagement.ca, shelly@metropropertymanagement.ca, shona@metropropertymanagement.ca","pcurran@metropropertymanagement.ca, rent@metropropertymanagement.ca, andrewfix5@metropropertymanagement.ca, keeley@metropropertymanagement.ca, shelly@metropropertymanagement.ca, shona@metropropertymanagement.ca",catch_all,1-709-237-5804,,new
-2026-11-20,Bluecore Media,https://bluecoredesign.com,"info@bluecoredesign.com, you@company.com",info@bluecoredesign.com,catch_all,(709) 200-2565,,new
-2026-11-20,Computer Tech Reviews,https://www.computertechreviews.com,"kamransharief@gmail.com, contact@computertechreviews.com",kamransharief@gmail.com,valid,,,new
-2026-11-20,Denver 7 Colorado News (KMGH),https://www.denver7.com,"closedcaption@thedenverchannel.com, ela.rodriguez@thedenverchannel.com, max.white@scripps.com, dl-corp-digital-support@scripps.com, maggy.wolanske@denver7.com","closedcaption@thedenverchannel.com, ela.rodriguez@thedenverchannel.com, max.white@scripps.com, dl-corp-digital-support@scripps.com, maggy.wolanske@denver7.com",catch_all,,,new
+2026-11-20,WebDelft,https://webdelft.com,info@webdelft.nl,info@webdelft.nl,valid,,,emailed
+2026-11-20,Lava,https://lava.nl,"lars@lava.nl, info@lava.nl, internships@lava.nl, pr@lava.nl, frank@lava.nl, jobs@lava.nl, hey@lava.nl","info@lava.nl, internships@lava.nl, pr@lava.nl, frank@lava.nl, jobs@lava.nl, hey@lava.nl",valid,,,emailed
+2026-11-20,Fabrique - Strategic digital design,https://www.fabrique.nl,info@fabrique.nl,info@fabrique.nl,catch_all,,,emailed
+2026-11-20,Snappy Techs,https://snappytechs.com,"techs@snappytechs.com, charles@snappytechs.com, accounting@snappytechs.com","charles@snappytechs.com, accounting@snappytechs.com",valid,613-606-8881,,emailed
+2026-11-20,Metro Property Management,https://metropropertymanagement.ca,"pcurran@metropropertymanagement.ca, rent@metropropertymanagement.ca, andrewfix5@metropropertymanagement.ca, keeley@metropropertymanagement.ca, shelly@metropropertymanagement.ca, shona@metropropertymanagement.ca","pcurran@metropropertymanagement.ca, rent@metropropertymanagement.ca, andrewfix5@metropropertymanagement.ca, keeley@metropropertymanagement.ca, shelly@metropropertymanagement.ca, shona@metropropertymanagement.ca",catch_all,1-709-237-5804,,emailed
+2026-11-20,Bluecore Media,https://bluecoredesign.com,"info@bluecoredesign.com, you@company.com",info@bluecoredesign.com,catch_all,(709) 200-2565,,emailed
+2026-11-20,Computer Tech Reviews,https://www.computertechreviews.com,"kamransharief@gmail.com, contact@computertechreviews.com",kamransharief@gmail.com,valid,,,emailed
+2026-11-20,Denver 7 Colorado News (KMGH),https://www.denver7.com,"closedcaption@thedenverchannel.com, ela.rodriguez@thedenverchannel.com, max.white@scripps.com, dl-corp-digital-support@scripps.com, maggy.wolanske@denver7.com","closedcaption@thedenverchannel.com, ela.rodriguez@thedenverchannel.com, max.white@scripps.com, dl-corp-digital-support@scripps.com, maggy.wolanske@denver7.com",catch_all,,,emailed
 2026-11-20,IBEW LU 68 – International Brotherhood of Electrical Workers Local Union 68,https://ibewlu68.com,ibew@ibewlu68.com,,unverified,303-297-0229,,new
 2026-11-20,#visitfrankfurt | Willkommen in Frankfurt am Main!,https://www.visitfrankfurt.travel,"max@mustermann.de, info@infofrankfurt.de",,unverified,,,new
-2026-11-20,Tool Advisor,https://tool-advisor.fr,"hello@tool-advisor.fr, martin.dupont@logiciel.com",hello@tool-advisor.fr,catch_all,,,new
+2026-11-20,Tool Advisor,https://tool-advisor.fr,"hello@tool-advisor.fr, martin.dupont@logiciel.com",hello@tool-advisor.fr,catch_all,,,emailed
 2026-11-20,Generix,https://www.generixgroup.com,"germany@generixgroup.com, benelux@generixgroup.com, generix.porto@generixgroup.com, comercial@generixgroup.com, contact@generixgroup.com, brazil@generixgroup.com, contact_romania@generixgroup.com, northamerica@generixgroup.com, info@generixgroup.com, info-italia@generixgroup.com, portugal@generixgroup.com",,unverified,,,new
 2026-11-20,Airfit system impression device,https://www.airfit-system.de,hello@airfit-system.de,,unverified,,,new
 2026-11-20,PPC Partners,https://www.ppcpartnersinc.com,user@domain.com,,invalid,,,new
-2026-11-20,Berkeleyside,https://www.berkeleyside.org,"members@berkeleyside.org, lance@cityside.com, editors@eastbaynosh.org, editors@berkeleyside.org, crime@berkeleyside.org, becki@citysidejournalism.org, nosh@berkeleyside.org","members@berkeleyside.org, editors@berkeleyside.org, crime@berkeleyside.org, nosh@berkeleyside.org, editors@eastbaynosh.org, becki@citysidejournalism.org",valid,,,new
+2026-11-20,Berkeleyside,https://www.berkeleyside.org,"members@berkeleyside.org, lance@cityside.com, editors@eastbaynosh.org, editors@berkeleyside.org, crime@berkeleyside.org, becki@citysidejournalism.org, nosh@berkeleyside.org","members@berkeleyside.org, editors@berkeleyside.org, crime@berkeleyside.org, nosh@berkeleyside.org, editors@eastbaynosh.org, becki@citysidejournalism.org",valid,,,emailed
 2026-11-20,Definitions.net,https://www.definitions.net,jena121@inbox.com,,unverified,,,new
 2026-11-20,Social Schools,https://www.socialschools.nl,"user@domain.com, socialschools@support.ovivio.com, info@socialschools.nl",,unverified,6802905,,new
-2026-11-21,Matter Agency,https://www.matteragency.co.nz,"hello@matteragency.co.nz, user@domain.com","hello@matteragency.co.nz, user@domain.com",valid,,,new
-2026-11-21,Solution Squad,https://solutionsquad.co.nz,"sales.akl@one.nz, info@solutionsquad.co.nz, support@solutionsquad.co.nz","sales.akl@one.nz, info@solutionsquad.co.nz, support@solutionsquad.co.nz",catch_all,302 7771,,new
-2026-11-21,Boyd Public Relations,https://www.boydpr.co.nz,info@boydpr.co.nz,info@boydpr.co.nz,valid,,,new
-2026-11-21,Tampa SEO Training Academy,https://www.tampa-seo.com,"steve@tampa-seo.com, hello@tampa-seo.com","steve@tampa-seo.com, hello@tampa-seo.com",catch_all,877-736-7361,,new
+2026-11-21,Matter Agency,https://www.matteragency.co.nz,"hello@matteragency.co.nz, user@domain.com","hello@matteragency.co.nz, user@domain.com",valid,,,emailed
+2026-11-21,Solution Squad,https://solutionsquad.co.nz,"sales.akl@one.nz, info@solutionsquad.co.nz, support@solutionsquad.co.nz","sales.akl@one.nz, info@solutionsquad.co.nz, support@solutionsquad.co.nz",catch_all,302 7771,,emailed
+2026-11-21,Boyd Public Relations,https://www.boydpr.co.nz,info@boydpr.co.nz,info@boydpr.co.nz,valid,,,emailed
+2026-11-21,Tampa SEO Training Academy,https://www.tampa-seo.com,"steve@tampa-seo.com, hello@tampa-seo.com","steve@tampa-seo.com, hello@tampa-seo.com",catch_all,877-736-7361,,emailed
 2026-11-21,Hook Media Marketing Agency,https://gethookmedia.com,growth@gethookmedia.com,,unverified,,,new
-2026-11-21,Brick Media,https://brickmediagroup.com,brickteam@brickmediagroup.com,brickteam@brickmediagroup.com,valid,,,new
+2026-11-21,Brick Media,https://brickmediagroup.com,brickteam@brickmediagroup.com,brickteam@brickmediagroup.com,valid,,,emailed
 2026-11-22,Campaignly Media,https://www.campaignlymedia.com,"founder@campaignlymedia.com, name@yourbrand.com",,unverified,,,new
-2026-11-22,NOIZE,https://noize.com.au,"hello@noize.com.au, support@noize.com.au","hello@noize.com.au, support@noize.com.au",catch_all,,,new
+2026-11-22,NOIZE,https://noize.com.au,"hello@noize.com.au, support@noize.com.au","hello@noize.com.au, support@noize.com.au",catch_all,,,emailed
 2026-11-22,Barcley Consulting,https://barcley.com.au,info@barcley.com.au,,unverified,571 4999,,new
-2026-11-22,Web Weavers,https://webweavers.com.au,paul@webweavers.com.au,paul@webweavers.com.au,catch_all,,,new
+2026-11-22,Web Weavers,https://webweavers.com.au,paul@webweavers.com.au,paul@webweavers.com.au,catch_all,,,emailed
 2026-11-22,Gold Coast Design Studio,https://gcds.com.au,"enquire@gcds.com.au, info@gcds.com.au",,unverified,,,new
-2026-11-22,The Idea Center,https://theideacenter.com,barry@theideacenter.com,barry@theideacenter.com,catch_all,(804) 264-3067,,new
+2026-11-22,The Idea Center,https://theideacenter.com,barry@theideacenter.com,barry@theideacenter.com,catch_all,(804) 264-3067,,emailed
 2026-11-22,YourSocialPros,https://www.yoursocialpros.com,"bobhalloran@yoursocialpros.com, user@domain.com",,invalid,,,new
 2026-11-22,James River Digital - A full-service web design and digital marketing agency.,https://jamesriverdigital.com,info@jamesriverdigital.com,,invalid,(804) 218-2156,,new
 2026-11-22,Diggius Digital Marketing | Digital Marketing Services in 200+ US Cities,https://www.diggius.com,"jane@company.com, hello@diggiusdigital.com, help@diggius.com",,unverified,,,new
-2026-11-22,"Website Development, Design, Strategy, Digital Agency",https://webcoda.com.au,info@webcoda.com.au,info@webcoda.com.au,valid,370 3636,,new
+2026-11-22,"Website Development, Design, Strategy, Digital Agency",https://webcoda.com.au,info@webcoda.com.au,info@webcoda.com.au,valid,370 3636,,emailed
 2026-11-22,Strange Marketing - Digital Solutions for Business Growth,https://www.strangemarketing.com.au,info@strangemarketing.com.au,,unverified,,,new
 2026-11-23,Onlincer,https://onlincer.com,"info@onlincer.com, you@company.com",,unverified,,,new
-2026-11-23,AI Scale Business,https://aiscalebusiness.com,clinton@aiscalebusiness.com,clinton@aiscalebusiness.com,catch_all,,,new
+2026-11-23,AI Scale Business,https://aiscalebusiness.com,clinton@aiscalebusiness.com,clinton@aiscalebusiness.com,catch_all,,,emailed
 2026-11-23,Alternative Graphics and Design,https://www.alternativegraphics.co.nz,aaron@alternativegraphics.co.nz,,invalid,,,new
-2026-11-23,Home | Austin Digital,https://austindigital.co.nz,rupert@austindigital.co.nz,rupert@austindigital.co.nz,catch_all,,,new
-2026-11-23,Gripped,https://gripped.io,"hello@gripped.io, rfp@gripped.io","hello@gripped.io, rfp@gripped.io",valid,909 9822,,new
-2026-11-23,Home | Bridge â The Sales Enablement Agency,https://www.weareyourbridge.com,jobs@weareyourbridge.com,jobs@weareyourbridge.com,valid,,,new
-2026-11-24,The Heard,https://www.hellotheheard.com,"joinus@hellotheheard.com, knockknock@hellotheheard.com","joinus@hellotheheard.com, knockknock@hellotheheard.com",valid,,,new
-2026-11-24,Global PR Agency | Award-Winning Campaigns | London & NY,https://ltprglobal.com,info@ltprglobal.com,info@ltprglobal.com,catch_all,,,new
-2026-11-24,"Boldspace | Branding, Creative & PR Agency",https://www.boldspace.com,"support@anthropic.com, enquiries@boldspace.com","support@anthropic.com, enquiries@boldspace.com",catch_all,,,new
-2026-11-24,Happy Yolk - Award-Winning Social Media Marketing Agency in London,https://www.happyyolk.com,hello@happyyolk.com,hello@happyyolk.com,valid,,,new
-2026-11-24,Marketing Agency Compare,https://marketingagencycompare.co.uk,info@marketingagencycompare.co.uk,info@marketingagencycompare.co.uk,valid,,,new
-2026-11-24,Expert PPC & SEO Agency UK | HeroSEO,https://heroseo.co.uk,"you@company.com, andy@company.com, hello@heroseo.co.uk",hello@heroseo.co.uk,catch_all,273 1100,,new
-2026-11-24,Brighton SEO Agency,https://brightonseoagency.com,"sale@brightonseoagency.com, %20sale@brightonseoagency.com, admin@brightonseoagency.com, youremail@domain.com","sale@brightonseoagency.com, %20sale@brightonseoagency.com, admin@brightonseoagency.com, youremail@domain.com",catch_all,7475352330,,new
-2026-11-24,MxD,https://www.mxd.digital,hello@mxd.digital,hello@mxd.digital,catch_all,+1 315 888 3822,,new
-2026-11-24,"PPC, Paid Social & Content Marketing Agency in Brighton | Prolific 10",https://www.prolific10.com,hello@prolific10.com,hello@prolific10.com,catch_all,838 1142,,new
-2026-11-24,Podium Design,https://www.podiumdesign.co.uk,"jane@yourbusiness.co.uk, spencer@podiumdesign.co.uk, you@company.co.uk",spencer@podiumdesign.co.uk,valid,907 5758,,new
+2026-11-23,Home | Austin Digital,https://austindigital.co.nz,rupert@austindigital.co.nz,rupert@austindigital.co.nz,catch_all,,,emailed
+2026-11-23,Gripped,https://gripped.io,"hello@gripped.io, rfp@gripped.io","hello@gripped.io, rfp@gripped.io",valid,909 9822,,emailed
+2026-11-23,Home | Bridge â The Sales Enablement Agency,https://www.weareyourbridge.com,jobs@weareyourbridge.com,jobs@weareyourbridge.com,valid,,,emailed
+2026-11-24,The Heard,https://www.hellotheheard.com,"joinus@hellotheheard.com, knockknock@hellotheheard.com","joinus@hellotheheard.com, knockknock@hellotheheard.com",valid,,,emailed
+2026-11-24,Global PR Agency | Award-Winning Campaigns | London & NY,https://ltprglobal.com,info@ltprglobal.com,info@ltprglobal.com,catch_all,,,emailed
+2026-11-24,"Boldspace | Branding, Creative & PR Agency",https://www.boldspace.com,"support@anthropic.com, enquiries@boldspace.com","support@anthropic.com, enquiries@boldspace.com",catch_all,,,emailed
+2026-11-24,Happy Yolk - Award-Winning Social Media Marketing Agency in London,https://www.happyyolk.com,hello@happyyolk.com,hello@happyyolk.com,valid,,,emailed
+2026-11-24,Marketing Agency Compare,https://marketingagencycompare.co.uk,info@marketingagencycompare.co.uk,info@marketingagencycompare.co.uk,valid,,,emailed
+2026-11-24,Expert PPC & SEO Agency UK | HeroSEO,https://heroseo.co.uk,"you@company.com, andy@company.com, hello@heroseo.co.uk",hello@heroseo.co.uk,catch_all,273 1100,,emailed
+2026-11-24,Brighton SEO Agency,https://brightonseoagency.com,"sale@brightonseoagency.com, %20sale@brightonseoagency.com, admin@brightonseoagency.com, youremail@domain.com","sale@brightonseoagency.com, %20sale@brightonseoagency.com, admin@brightonseoagency.com, youremail@domain.com",catch_all,7475352330,,emailed
+2026-11-24,MxD,https://www.mxd.digital,hello@mxd.digital,hello@mxd.digital,catch_all,+1 315 888 3822,,emailed
+2026-11-24,"PPC, Paid Social & Content Marketing Agency in Brighton | Prolific 10",https://www.prolific10.com,hello@prolific10.com,hello@prolific10.com,catch_all,838 1142,,emailed
+2026-11-24,Podium Design,https://www.podiumdesign.co.uk,"jane@yourbusiness.co.uk, spencer@podiumdesign.co.uk, you@company.co.uk",spencer@podiumdesign.co.uk,valid,907 5758,,emailed
 2026-11-24,Phoenix Pixel Studios,https://phoenixpixelstudios.co.uk,contactus@phoenixpixelstudios.co.uk,,unverified,0786409016,,new
-2026-11-24,OWD Website,https://owdwebdesign.uk,info@owdwebdesign.uk,info@owdwebdesign.uk,catch_all,,,new
+2026-11-24,OWD Website,https://owdwebdesign.uk,info@owdwebdesign.uk,info@owdwebdesign.uk,catch_all,,,emailed
 2026-11-24,justregistered,https://justregistered.co.uk,hello@justregistered.co.uk,,unverified,4471161,,new
 2026-11-25,Oryn Digital Marketing Maastricht — Content. Ads. Websites.,https://www.oryndigitalmarketing.com,contact@oryndigitalmarketing.com,,invalid,,,new
 2026-11-25,FounderPal,https://founderpal.ai,support@founderpal.ai,,invalid,,,new
-2026-11-25,Mister Sales,https://mistersales.nu,"info@misterchat.nu, jan-pieter@mistersales.nu","info@misterchat.nu, jan-pieter@mistersales.nu",valid,,,new
+2026-11-25,Mister Sales,https://mistersales.nu,"info@misterchat.nu, jan-pieter@mistersales.nu","info@misterchat.nu, jan-pieter@mistersales.nu",valid,,,emailed
 2026-11-25,Home,https://www.mssas.nl,info@mssas.nl,,invalid,6427200,,new
-2026-11-25,FIFEC Consultancy BV,http://www.fifec.eu,info@fifec.nl,info@fifec.nl,catch_all,3164370903,,new
-2026-11-25,Sales & Verkoop Training | Aristeo  B2B | Nederland | Eindhoven,https://aristeo.eu,info@aristeo.eu,info@aristeo.eu,valid,,,new
+2026-11-25,FIFEC Consultancy BV,http://www.fifec.eu,info@fifec.nl,info@fifec.nl,catch_all,3164370903,,emailed
+2026-11-25,Sales & Verkoop Training | Aristeo  B2B | Nederland | Eindhoven,https://aristeo.eu,info@aristeo.eu,info@aristeo.eu,valid,,,emailed
 2026-11-26,HWM Agentur,https://www.hwm-agentur.de,info@hwm-agentur.de,,unverified,,,new
-2026-11-26,"Webdesign Agentur & Suchmaschinen Optimierung | Bergisch Digital - KI, IT & WEB",https://www.bergisch-digital-agentur.de,"name@firma.de, info@bergisch-digital-agentur.de, team@bergisch-digital-check.de, name@ihr-betrieb.de",team@bergisch-digital-check.de,catch_all,,,new
-2026-11-26,BIG BANG UNTERNEHMER – Plattform für KI und Unternehmertum,https://www.dup-magazin.de,"no-autor@web-ebox.com, buchholz@jdb.de, fg@finevision.de, schlumm@jdb.de, christian.slotta@dub.de, redaktion@bigbang-unternehmer.de, mennenga@jdb.de, schneider@jdb.de, makkus@jdb.de, janssen@jdb.de, ungar@jdb.de, dup@pressup.de, redaktion@dup-magazin.de, williams@jdb.de, schmidt@jdb.de, busch@jdb.de, williams@jdb.demediadaten, tobias.vecker@sprylab.com","no-autor@web-ebox.com, buchholz@jdb.de, schlumm@jdb.de, schneider@jdb.de, janssen@jdb.de, williams@jdb.de, schmidt@jdb.de, busch@jdb.de, christian.slotta@dub.de, redaktion@bigbang-unternehmer.de, redaktion@dup-magazin.de, tobias.vecker@sprylab.com",catch_all,,,new
+2026-11-26,"Webdesign Agentur & Suchmaschinen Optimierung | Bergisch Digital - KI, IT & WEB",https://www.bergisch-digital-agentur.de,"name@firma.de, info@bergisch-digital-agentur.de, team@bergisch-digital-check.de, name@ihr-betrieb.de",team@bergisch-digital-check.de,catch_all,,,emailed
+2026-11-26,BIG BANG UNTERNEHMER – Plattform für KI und Unternehmertum,https://www.dup-magazin.de,"no-autor@web-ebox.com, buchholz@jdb.de, fg@finevision.de, schlumm@jdb.de, christian.slotta@dub.de, redaktion@bigbang-unternehmer.de, mennenga@jdb.de, schneider@jdb.de, makkus@jdb.de, janssen@jdb.de, ungar@jdb.de, dup@pressup.de, redaktion@dup-magazin.de, williams@jdb.de, schmidt@jdb.de, busch@jdb.de, williams@jdb.demediadaten, tobias.vecker@sprylab.com","no-autor@web-ebox.com, buchholz@jdb.de, schlumm@jdb.de, schneider@jdb.de, janssen@jdb.de, williams@jdb.de, schmidt@jdb.de, busch@jdb.de, christian.slotta@dub.de, redaktion@bigbang-unternehmer.de, redaktion@dup-magazin.de, tobias.vecker@sprylab.com",catch_all,,,emailed
 2026-11-26,TOP CONSULTANT,https://www.top-consultant.de,info@top-consultant.de,,invalid,551 9498,,new
-2026-11-26,Digital Approach,https://digitalapproach.co.uk,hello@digitalapproach.co.uk,hello@digitalapproach.co.uk,catch_all,318 6040,,new
+2026-11-26,Digital Approach,https://digitalapproach.co.uk,hello@digitalapproach.co.uk,hello@digitalapproach.co.uk,catch_all,318 6040,,emailed
 2026-11-26,PPC Agency Liverpool | Google Ads & Meta Ads Experts,https://www.ppcagencyliverpool.com,info@ppcagencyliverpool.com,,invalid,665 0029,,new
-2026-11-26,Three Clicks Digital Website,https://threeclicksdigital.co.uk,daniel@threeclicksdigital.co.uk,daniel@threeclicksdigital.co.uk,catch_all,,,new
-2026-11-26,Paramount Digital,https://paramountdigital.co.uk,marketing@paramountdigital.co.uk,marketing@paramountdigital.co.uk,valid,744 7474,,new
-2026-11-26,All Right Liverpool,https://www.allrightliverpool.co.uk,support@allrightliverpool.co.uk,support@allrightliverpool.co.uk,catch_all,,,new
-2026-11-26,We Are Pink,https://www.wearepink.co.uk,hello@wearepink.co.uk,hello@wearepink.co.uk,valid,909 2231,,new
+2026-11-26,Three Clicks Digital Website,https://threeclicksdigital.co.uk,daniel@threeclicksdigital.co.uk,daniel@threeclicksdigital.co.uk,catch_all,,,emailed
+2026-11-26,Paramount Digital,https://paramountdigital.co.uk,marketing@paramountdigital.co.uk,marketing@paramountdigital.co.uk,valid,744 7474,,emailed
+2026-11-26,All Right Liverpool,https://www.allrightliverpool.co.uk,support@allrightliverpool.co.uk,support@allrightliverpool.co.uk,catch_all,,,emailed
+2026-11-26,We Are Pink,https://www.wearepink.co.uk,hello@wearepink.co.uk,hello@wearepink.co.uk,valid,909 2231,,emailed
 2026-11-26,Web Design Liverpool,https://web-design-in-liverpool.co.uk,contactus@web-design-in-liverpool.co.uk,,invalid,914 9726,,new
-2026-11-26,Honeybyte,https://www.honeybyte.co.uk,"hello@honeybyte.co.uk, user@domain.com","hello@honeybyte.co.uk, user@domain.com",valid,,,new
-2026-11-26,Brightvue Website Design,https://brightvue.co.uk,info@brightvue.co.uk,info@brightvue.co.uk,valid,459 7559,,new
+2026-11-26,Honeybyte,https://www.honeybyte.co.uk,"hello@honeybyte.co.uk, user@domain.com","hello@honeybyte.co.uk, user@domain.com",valid,,,emailed
+2026-11-26,Brightvue Website Design,https://brightvue.co.uk,info@brightvue.co.uk,info@brightvue.co.uk,valid,459 7559,,emailed
 2026-11-26,Liverpool — Award-Winning Web Design Studio,https://websitedesignerliverpool.com,"hello@liverpool.studio, jane@company.com",,unverified,,,new
-2026-11-26,Sharon Phillips: Award-Winning B2B Brisbane Sales Coach in Australia,https://sharon.sales2success.com.au,sharon@sales2success.com.au,sharon@sales2success.com.au,valid,,,new
-2026-11-27,Public Relations Agency Brisbane,https://publicrelationsbrisbane.com.au,admin@adonimedia.com.au,admin@adonimedia.com.au,valid,,,new
-2026-11-27,Your Site Title,https://www.savagemedia.com.au,"hello@savagemedia.com.au, user@domain.com, mark@savagemedia.com.au","hello@savagemedia.com.au, mark@savagemedia.com.au, user@domain.com",catch_all,4336848,,new
+2026-11-26,Sharon Phillips: Award-Winning B2B Brisbane Sales Coach in Australia,https://sharon.sales2success.com.au,sharon@sales2success.com.au,sharon@sales2success.com.au,valid,,,emailed
+2026-11-27,Public Relations Agency Brisbane,https://publicrelationsbrisbane.com.au,admin@adonimedia.com.au,admin@adonimedia.com.au,valid,,,emailed
+2026-11-27,Your Site Title,https://www.savagemedia.com.au,"hello@savagemedia.com.au, user@domain.com, mark@savagemedia.com.au","hello@savagemedia.com.au, mark@savagemedia.com.au, user@domain.com",catch_all,4336848,,emailed
 2026-11-27,SEO Service Agency,https://seoserviceagency.com.au,vishal@seoserviceagency.com.au,,unverified,,,new
-2026-11-28,Empire9 Digital Marketing Agency,https://empire9.co.nz,digital@empire9.co.nz,digital@empire9.co.nz,catch_all,379 9964,,new
-2026-11-28,DigitalSimple,https://www.digitalsimple.co.nz,"hello@digitalsimple.co.nz, you@company.co.nz",hello@digitalsimple.co.nz,catch_all,,,new
-2026-11-28,Traction Marketing,https://tractionmarketing.nz,hello@tractionmarketing.nz,hello@tractionmarketing.nz,valid,384 0101,,new
-2026-11-28,KZN Digital,https://www.kzndigital.co.nz,hello@kzndigital.co.nz,hello@kzndigital.co.nz,catch_all,,,new
-2026-11-28,Metavorx Digital Agency,https://metavorx.co.nz,support@metavorx.co.nz,support@metavorx.co.nz,catch_all,,,new
-2026-11-28,Elevate Digital,https://elevatedigital.co.nz,admin@elevatedigital.co.nz,admin@elevatedigital.co.nz,catch_all,2219556,,new
+2026-11-28,Empire9 Digital Marketing Agency,https://empire9.co.nz,digital@empire9.co.nz,digital@empire9.co.nz,catch_all,379 9964,,emailed
+2026-11-28,DigitalSimple,https://www.digitalsimple.co.nz,"hello@digitalsimple.co.nz, you@company.co.nz",hello@digitalsimple.co.nz,catch_all,,,emailed
+2026-11-28,Traction Marketing,https://tractionmarketing.nz,hello@tractionmarketing.nz,hello@tractionmarketing.nz,valid,384 0101,,emailed
+2026-11-28,KZN Digital,https://www.kzndigital.co.nz,hello@kzndigital.co.nz,hello@kzndigital.co.nz,catch_all,,,emailed
+2026-11-28,Metavorx Digital Agency,https://metavorx.co.nz,support@metavorx.co.nz,support@metavorx.co.nz,catch_all,,,emailed
+2026-11-28,Elevate Digital,https://elevatedigital.co.nz,admin@elevatedigital.co.nz,admin@elevatedigital.co.nz,catch_all,2219556,,emailed
 2026-11-28,Innovate Digital | Digital Marketing Agency Christchurch NZ,https://innovatedigital.nz,john@doe.com,,unverified,,,new
 2026-11-28,FindSEO,https://findseo.net,"you@youragency.com, you@company.com",,unverified,,,new
 2026-11-28,SEO Christchurch,https://seochristchurch.net.nz,hello@seochristchurch.net.nz,,unverified,"400 294 
  
  
  0800",,new
-2026-11-28,Christchurch SEO | EightySix Digital,https://christchurchseo.co.nz,"stu@eightysix.digital, you@yourbusiness.co.nz",stu@eightysix.digital,valid,315 9912,,new
-2026-11-28,Digital Marketing Agency in Christchurch: DeeGeeDee NZ,https://www.deegeedee.com,"dean@deegeedee.com, %20dean@deegeedee.com",dean@deegeedee.com,valid,,,new
-2026-11-28,Happy Monday Digital Agency,https://happymonday.co.nz,digital@happymonday.co.nz,digital@happymonday.co.nz,valid,348 2114,,new
-2026-11-28,Christchurch SEO & Digital Marketing Agency | Digital Influence,https://www.getdigitalinfluence.com,letswin@getdigitalinfluence.com,letswin@getdigitalinfluence.com,catch_all,926 0700,,new
-2026-11-28,Little White House Marketing,https://www.littlewhitehousemarketing.com,hello@lwhmarketing.com,hello@lwhmarketing.com,valid,202 1138,,new
+2026-11-28,Christchurch SEO | EightySix Digital,https://christchurchseo.co.nz,"stu@eightysix.digital, you@yourbusiness.co.nz",stu@eightysix.digital,valid,315 9912,,emailed
+2026-11-28,Digital Marketing Agency in Christchurch: DeeGeeDee NZ,https://www.deegeedee.com,"dean@deegeedee.com, %20dean@deegeedee.com",dean@deegeedee.com,valid,,,emailed
+2026-11-28,Happy Monday Digital Agency,https://happymonday.co.nz,digital@happymonday.co.nz,digital@happymonday.co.nz,valid,348 2114,,emailed
+2026-11-28,Christchurch SEO & Digital Marketing Agency | Digital Influence,https://www.getdigitalinfluence.com,letswin@getdigitalinfluence.com,letswin@getdigitalinfluence.com,catch_all,926 0700,,emailed
+2026-11-28,Little White House Marketing,https://www.littlewhitehousemarketing.com,hello@lwhmarketing.com,hello@lwhmarketing.com,valid,202 1138,,emailed
 2026-11-28,"BC Web Design | Christchurch, New Zealand Digital Marketing Agency",https://www.bcwebdesign.co.nz,william@bcwebdesign.co.nz,,unverified,,,new
-2026-11-28,Creative Brand & Website Design Agency Christchurch | George Design,https://www.georgedesign.co.nz,"hello@georgedesign.co.nz, user@domain.com","hello@georgedesign.co.nz, user@domain.com",catch_all,499 6336,,new
+2026-11-28,Creative Brand & Website Design Agency Christchurch | George Design,https://www.georgedesign.co.nz,"hello@georgedesign.co.nz, user@domain.com","hello@georgedesign.co.nz, user@domain.com",catch_all,499 6336,,emailed
 2026-11-28,ITDM | Creating Value. Inspiring Growth.,https://itdm.in,"inquiry@itdm.in, you@business.com",,invalid,696 0079,,new
 2026-11-28,SEO Agentur,https://www.seoagentur.de,info@seoagentur.de,,unverified,,,new
-2026-11-28,Visuosofts,https://www.visuosofts.com,"your@email.com, you@company.co.uk, info@visuosofts.com",info@visuosofts.com,catch_all,387 0556,,new
-2026-11-28,Google Ads-bureau met bewezen ROAS | DVAgency,https://dvagency.net,"jij@bedrijf.nl, info@dvagency.net",info@dvagency.net,valid,8966975,,new
-2026-11-28,Clear B2B,https://www.clearb2b.com,thinking@clearb2b.com,thinking@clearb2b.com,valid,285 6260,,new
-2026-11-28,Sales agency: B2B sales uitbesteden door een sales expert,https://www.smarthunter.nl,hello@smarthunter.nl,hello@smarthunter.nl,valid,2091091,,new
-2026-11-28,Lokalvorne.de,https://lokalvorne.de,info@lokalvorne.de,info@lokalvorne.de,valid,1577 4487350,,new
-2026-11-29,Sales Manufactory Group,https://salesmanufactory.de,info@salesmanufactory.de,info@salesmanufactory.de,valid,,,new
-2026-11-29,Power Plus Communications AG – Smart Meter Gateways und Kommunika­tions­­systeme für die Digitali­sierung der Energie­wende,https://www.ppc-ag.de,info@ppc-ag.de,info@ppc-ag.de,catch_all,621 4016,,new
-2026-11-29,PPC-Infoportal,https://info.ppc-ag.de,"datenschutz@ppc-ag.de, info@ppc-ag.de","datenschutz@ppc-ag.de, info@ppc-ag.de",catch_all,621 4016,,new
-2026-11-29,WEDEON GmbH,https://webdesign-mannheim.org,"mannheim@wedeon.de, info@wedeon.de, info@webdesign-mannheim.org","mannheim@wedeon.de, info@wedeon.de",valid,4907637,,new
+2026-11-28,Visuosofts,https://www.visuosofts.com,"your@email.com, you@company.co.uk, info@visuosofts.com",info@visuosofts.com,catch_all,387 0556,,emailed
+2026-11-28,Google Ads-bureau met bewezen ROAS | DVAgency,https://dvagency.net,"jij@bedrijf.nl, info@dvagency.net",info@dvagency.net,valid,8966975,,emailed
+2026-11-28,Clear B2B,https://www.clearb2b.com,thinking@clearb2b.com,thinking@clearb2b.com,valid,285 6260,,emailed
+2026-11-28,Sales agency: B2B sales uitbesteden door een sales expert,https://www.smarthunter.nl,hello@smarthunter.nl,hello@smarthunter.nl,valid,2091091,,emailed
+2026-11-28,Lokalvorne.de,https://lokalvorne.de,info@lokalvorne.de,info@lokalvorne.de,valid,1577 4487350,,emailed
+2026-11-29,Sales Manufactory Group,https://salesmanufactory.de,info@salesmanufactory.de,info@salesmanufactory.de,valid,,,emailed
+2026-11-29,Power Plus Communications AG – Smart Meter Gateways und Kommunika­tions­­systeme für die Digitali­sierung der Energie­wende,https://www.ppc-ag.de,info@ppc-ag.de,info@ppc-ag.de,catch_all,621 4016,,emailed
+2026-11-29,PPC-Infoportal,https://info.ppc-ag.de,"datenschutz@ppc-ag.de, info@ppc-ag.de","datenschutz@ppc-ag.de, info@ppc-ag.de",catch_all,621 4016,,emailed
+2026-11-29,WEDEON GmbH,https://webdesign-mannheim.org,"mannheim@wedeon.de, info@wedeon.de, info@webdesign-mannheim.org","mannheim@wedeon.de, info@wedeon.de",valid,4907637,,emailed
 2026-11-29,Mannheims-Web,https://www.mannheims-web.de,mail@mannheims-web.de,,unverified,4408826,,new
-2026-11-29,KDM Digital,https://www.kdmdigital.co.nz,info@keredigitalmarketing.com,info@keredigitalmarketing.com,valid,,,new
+2026-11-29,KDM Digital,https://www.kdmdigital.co.nz,info@keredigitalmarketing.com,info@keredigitalmarketing.com,valid,,,emailed
 2026-11-29,Web Design Nelson | Website Designer Nelson NZ | Nelson Web Co,https://nelsonwebco.co.nz,blake@nelsonwebco.co.nz,,invalid,295 4838,,new
-2026-11-29,Peer Sales Agency,https://peersalesagency.com,info@peersalesagency.com,info@peersalesagency.com,valid,(402) 224-6191,,new
-2026-11-29,ASI Consulting,https://www.asi-ne.com,"jaime@asi-ne.com, user@domain.com, info@asi-ne.com","jaime@asi-ne.com, info@asi-ne.com, user@domain.com",catch_all,,,new
-2026-11-29,Social Media Omaha,https://socialmediaomaha.com,"shane@shanel65.sg-host.com, contact@socialmediaomaha.com",contact@socialmediaomaha.com,catch_all,402.575.8448,,new
-2026-11-29,Betts & Burton,https://www.bettsandburton.com,hello@bettsandburton.com,hello@bettsandburton.com,catch_all,,,new
-2026-11-29,Cambridge Consultants,https://www.cambridgeconsultants.com,camb.recruitment@cambridgeconsultants.com,camb.recruitment@cambridgeconsultants.com,valid,,,new
-2026-11-30,KLOEPFEL by EPSA,https://kloepfel-consulting.com,"recruiting@kloepfel-consulting.com, rendite@kloepfel-consulting.com, info@kloepfel-consulting.com","recruiting@kloepfel-consulting.com, rendite@kloepfel-consulting.com, info@kloepfel-consulting.com",valid,,,new
+2026-11-29,Peer Sales Agency,https://peersalesagency.com,info@peersalesagency.com,info@peersalesagency.com,valid,(402) 224-6191,,emailed
+2026-11-29,ASI Consulting,https://www.asi-ne.com,"jaime@asi-ne.com, user@domain.com, info@asi-ne.com","jaime@asi-ne.com, info@asi-ne.com, user@domain.com",catch_all,,,emailed
+2026-11-29,Social Media Omaha,https://socialmediaomaha.com,"shane@shanel65.sg-host.com, contact@socialmediaomaha.com",contact@socialmediaomaha.com,catch_all,402.575.8448,,emailed
+2026-11-29,Betts & Burton,https://www.bettsandburton.com,hello@bettsandburton.com,hello@bettsandburton.com,catch_all,,,emailed
+2026-11-29,Cambridge Consultants,https://www.cambridgeconsultants.com,camb.recruitment@cambridgeconsultants.com,camb.recruitment@cambridgeconsultants.com,valid,,,emailed
+2026-11-30,KLOEPFEL by EPSA,https://kloepfel-consulting.com,"recruiting@kloepfel-consulting.com, rendite@kloepfel-consulting.com, info@kloepfel-consulting.com","recruiting@kloepfel-consulting.com, rendite@kloepfel-consulting.com, info@kloepfel-consulting.com",valid,,,emailed
 2026-11-30,Deutschlands Experten,https://deutschlands-experten.de,name@betrieb.de,,unverified,761 2212,,new
-2026-11-30,i2b Global Inc.,https://www.i2bglobal.com,sales@i2bglobal.com,sales@i2bglobal.com,valid,905-527-4918,,new
-2026-11-30,PPC Pros Canada,https://ppcproscanada.com,ads@ppcproscanada.com,ads@ppcproscanada.com,catch_all,+1 647-873-9511,,new
-2026-12-03,Timmons&Company,https://timmonsandcompany.com,bk@timmonsandcompany.com,bk@timmonsandcompany.com,valid,(267) 483-8220,,new
+2026-11-30,i2b Global Inc.,https://www.i2bglobal.com,sales@i2bglobal.com,sales@i2bglobal.com,valid,905-527-4918,,emailed
+2026-11-30,PPC Pros Canada,https://ppcproscanada.com,ads@ppcproscanada.com,ads@ppcproscanada.com,catch_all,+1 647-873-9511,,emailed
+2026-12-03,Timmons&Company,https://timmonsandcompany.com,bk@timmonsandcompany.com,bk@timmonsandcompany.com,valid,(267) 483-8220,,emailed
 2026-12-04,Viwork Digital,https://viworkdigital.com,"info@viworkdigital.com, %20info@viworkdigital.com",,unverified,1-9779196156,,new
-2026-12-04,Green Media Bremen,https://www.greenmediabremen.de,info@greenmediabremen.de,info@greenmediabremen.de,catch_all,,,new
-2026-12-04,CLIC The Agency,http://clictheagency.de,"veysel@clictheagency.de, melanie@clictheagency.de, adam@clictheagency.de, kontakt@clictheagency.de, touuzy@clictheagency.de","veysel@clictheagency.de, melanie@clictheagency.de, adam@clictheagency.de, kontakt@clictheagency.de, touuzy@clictheagency.de",valid,,,new
+2026-12-04,Green Media Bremen,https://www.greenmediabremen.de,info@greenmediabremen.de,info@greenmediabremen.de,catch_all,,,emailed
+2026-12-04,CLIC The Agency,http://clictheagency.de,"veysel@clictheagency.de, melanie@clictheagency.de, adam@clictheagency.de, kontakt@clictheagency.de, touuzy@clictheagency.de","veysel@clictheagency.de, melanie@clictheagency.de, adam@clictheagency.de, kontakt@clictheagency.de, touuzy@clictheagency.de",valid,,,emailed
 2026-12-04,Social Media Ads Agentur Bremen | socialbusinessmedia,https://socialbusinessmedia.de,"name@organisation.de, kontakt@socialbusinessmedia.de",,unverified,,,new
 2026-12-04,Full-Service-Digitalagentur in Bremen | Webmen,https://www.webmen.de,"info@webmen.de, mail@domain.de",,unverified,421 2434,,new
 2026-12-05,Wanderlust Design,https://www.wanderlustdesign.co.nz,"paula@wanderlustdesign.co.nz, paula@wanderlustdesign.net",,unverified,227 9990,,new
-2026-12-05,eForce Tucson Digital Marketing Agency | Web Design | SEO | Social Media Marketing,https://eforcemarketing.com,robert@eforcemarketing.com,robert@eforcemarketing.com,catch_all,520-309-0798,,new
-2026-12-06,Starworks,https://www.starworks.com.au,support@starworks.com.au,support@starworks.com.au,catch_all,,,new
-2026-12-06,Launch Experts,https://launchexperts.co,info@launchexperts.co,info@launchexperts.co,catch_all,391 3573,,new
+2026-12-05,eForce Tucson Digital Marketing Agency | Web Design | SEO | Social Media Marketing,https://eforcemarketing.com,robert@eforcemarketing.com,robert@eforcemarketing.com,catch_all,520-309-0798,,emailed
+2026-12-06,Starworks,https://www.starworks.com.au,support@starworks.com.au,support@starworks.com.au,catch_all,,,emailed
+2026-12-06,Launch Experts,https://launchexperts.co,info@launchexperts.co,info@launchexperts.co,catch_all,391 3573,,emailed
 2026-12-06,Gold Coast SEO,https://goldcoastseo.au,hello@goldcoastseo.au,,unverified,,,new
 2026-12-06,Conversion Advantage,https://conversionadvantage.com.au,olivia@conversionadvantage.com.au,olivia@conversionadvantage.com.au,valid,"639 
  
- 1300",,new
-2026-12-06,Zakazukha,https://zakazukha.com,info@zakazukha.com,info@zakazukha.com,valid,,,new
-2026-12-06,Anicca,https://anicca.co.uk,enquiries@anicca.co.uk,enquiries@anicca.co.uk,valid,254 7224,,new
-2026-12-06,Purposive Digital Marketing – Leicester's premier marketing agency,https://purposivedigitalmarketing.com,"purposive247@gmail.com, contact@purposivedigitalmarketing.com, info@exampler.com",purposive247@gmail.com,valid,448 3632,,new
+ 1300",,emailed
+2026-12-06,Zakazukha,https://zakazukha.com,info@zakazukha.com,info@zakazukha.com,valid,,,emailed
+2026-12-06,Anicca,https://anicca.co.uk,enquiries@anicca.co.uk,enquiries@anicca.co.uk,valid,254 7224,,emailed
+2026-12-06,Purposive Digital Marketing – Leicester's premier marketing agency,https://purposivedigitalmarketing.com,"purposive247@gmail.com, contact@purposivedigitalmarketing.com, info@exampler.com",purposive247@gmail.com,valid,448 3632,,emailed
 2026-12-06,iMÂ² Consulting,https://im2marketing.co.uk,"name@company.co.uk, info@im2.co.za",,unverified,,,new
 2026-12-06,AH Web SEO,https://ahwebseo.co.uk,alex@ahwebseo.co.uk,,invalid,0747300928,,new
-2026-12-06,Visions Design | Global Award-Winning Marketing Agency,https://www.visionsdesign.co.uk,info@visionsdesign.co.uk,info@visionsdesign.co.uk,catch_all,,,new
+2026-12-06,Visions Design | Global Award-Winning Marketing Agency,https://www.visionsdesign.co.uk,info@visionsdesign.co.uk,info@visionsdesign.co.uk,catch_all,,,emailed
 2026-12-06,AdsFlair,https://adsflair.com,contact@adsflair.com,,unverified,846 8603,,new
-2026-12-06,FU Media,https://fu-media.co.uk,info@fu-media.co.uk,info@fu-media.co.uk,valid,2533445,,new
-2026-12-06,Nifty Thinking,https://www.niftythinking.co.uk,hello@niftythinking.co.uk,hello@niftythinking.co.uk,valid,845 463 5135,,new
-2026-12-06,Web Designers Leicester,https://www.webdesignersleicester.co.uk,info@webdesignersleicester.co.uk,info@webdesignersleicester.co.uk,valid,442 2385,,new
+2026-12-06,FU Media,https://fu-media.co.uk,info@fu-media.co.uk,info@fu-media.co.uk,valid,2533445,,emailed
+2026-12-06,Nifty Thinking,https://www.niftythinking.co.uk,hello@niftythinking.co.uk,hello@niftythinking.co.uk,valid,845 463 5135,,emailed
+2026-12-06,Web Designers Leicester,https://www.webdesignersleicester.co.uk,info@webdesignersleicester.co.uk,info@webdesignersleicester.co.uk,valid,442 2385,,emailed
 2026-12-06,The Marketing Blender,https://www.themarketingblender.com,hello@yourdomain.com,,invalid,877-312-5363,,new
-2026-12-06,BLeap Digital,https://bleapdigital.us,"neeraj@bleapdigital.com, info@bleapdigital.com","neeraj@bleapdigital.com, info@bleapdigital.com",valid,(972) 904-0018,,new
-2026-12-06,Thrive PR + Marketing,https://www.thrivepublicrelations.com,kellykirkendollthriveprmarketing@thrivepublicrelations.com,kellykirkendollthriveprmarketing@thrivepublicrelations.com,valid,,,new
-2026-12-07,Baltimore Lead Generation,https://baltimoreleadgeneration.com,"info.biroq@gmail.com, info@blg.com, info@biroqconsulting.com","info.biroq@gmail.com, info@blg.com",valid,(202) 929-0560,,new
-2026-12-07,24seven Leads,https://24sevenleads.de,info@24sevenleads.de,info@24sevenleads.de,catch_all,4369365,,new
-2026-12-07,Synter,https://synterai.com,"alex@company.com, joel@synterai.com, security@synterai.com, john@company.com, privacy@synterai.com","joel@synterai.com, security@synterai.com, privacy@synterai.com",valid,,,new
-2026-12-07,Batten & Company – die führende strategische Unternehmensberatung,https://www.batten-company.com,mail@batten-company.com,mail@batten-company.com,valid,,,new
-2026-12-07,UMSATZGURUS,https://umsatzgurus.de,"name@unternehmen.de, hello@umsatzgurus.de",hello@umsatzgurus.de,valid,5425773,,new
-2026-12-07,WirtschaftsWoche: Das fÃ¼hrende Wirtschaftsmagazin | WiWo,https://www.wiwo.de,kundenservice@wiwo.de,kundenservice@wiwo.de,catch_all,,,new
-2026-12-07,KBC,https://kbc-consultants.com,"m.oezkarabacak@kbc-consultants.com, c.braun@kbc-consultants.com, c.paetsch@kbc-consultants.com, j.schmid@kbc-consultants.com, l.beer@kbc-consultants.com, s.altmann@kbc-consultants.com, m.neidhardt@kbc-consultants.com, m.toews@kbc-consultants.com, t.kirchhoff@kbc-consultants.com, o.fischer@kbc-consultants.com, n.v.splenyi@kbc-consultants.com, v.gradl@kbc-consultants.com, d.heringerherkner@kbc-consultants.com, d.langer@kbc-consultants.com, m.blechmann@kbc-consultants.com, v.ilge@kbc-consultants.com, m.stingl@kbc-consultants.com, y.lederer@kbc-consultants.com, j.jansky@kbc-consultants.com, j.dexheimer@kbc-consultants.com, s.knosp@kbc-consultants.com, v.stumpf@kbc-consultants.com, d.zeranski@kbc-consultants.com, l.roemer@kbc-consultants.com, y.orschiedt@kbc-consultants.com, t.wuetherich@kbc-consultants.com, t.budde@kbc-consultants.com, l.vanhattum@kbc-consultants.com, g.huber@kbc-consultants.com, l.jaeger@kbc-consultants.com, l.ehmcke@kbc-consultants.com, b.budde@kbc-consultants.com, l.michalek@kbc-consultants.com, f.molle@kbc-consultants.com, d.krause@kbc-consultants.com, j.wiesner@kbc-consultants.com, c.held@kbc-consultants.com, l.jendraszewski@kbc-consultants.com, n.lauer-neff@kbc-consultants.com, m.perbix@kbc-consultants.com, j.dowling@kbc-consultants.com, c.v.unruh@kbc-consultants.com, karriere@kbc-consultants.com, f.anzinger@kbc-consultants.com, m.betz@kbc-consultants.com, s.aydin@kbc-consultants.com, j.v.trott@kbc-consultants.com, f.fuchs@kbc-consultants.com, f.scherzinger@kbc-consultants.com, d.zyulyamov@kbc-consultants.com, f.schaub@kbc-consultants.com, info@kbc-consultants.com, j.le.claire@kbc-consultants.com, t.gaub@kbc-consultants.com, l.fahrmeier@kbc-consultants.com, j.otto@kbc-consultants.com, g.kuehn@kbc-consultants.com, m.klee@kbc-consultants.com, n.massari@kbc-consultants.com, l.kazander@kbc-consultants.com, p.berger@kbc-consultants.com, anfrage@kbc-consultants.com, f.feuerbach@kbc-consultants.com, s.kemeny@kbc-consultants.com, o.siebe@kbc-consultants.com, m.hein@kbc-consultants.com, a.lackerschmid@kbc-consultants.com, p.staffen@kbc-consultants.com, pr@kbc-consultants.com, j.isele@kbc-consultants.com, m.ganter@kbc-consultants.com","m.oezkarabacak@kbc-consultants.com, c.braun@kbc-consultants.com, c.paetsch@kbc-consultants.com, l.beer@kbc-consultants.com, s.altmann@kbc-consultants.com, m.neidhardt@kbc-consultants.com, m.toews@kbc-consultants.com, t.kirchhoff@kbc-consultants.com, o.fischer@kbc-consultants.com, n.v.splenyi@kbc-consultants.com, v.gradl@kbc-consultants.com, d.heringerherkner@kbc-consultants.com, d.langer@kbc-consultants.com, m.blechmann@kbc-consultants.com, v.ilge@kbc-consultants.com, m.stingl@kbc-consultants.com, y.lederer@kbc-consultants.com, j.jansky@kbc-consultants.com, j.dexheimer@kbc-consultants.com, s.knosp@kbc-consultants.com, v.stumpf@kbc-consultants.com, d.zeranski@kbc-consultants.com, l.roemer@kbc-consultants.com, y.orschiedt@kbc-consultants.com, t.wuetherich@kbc-consultants.com, t.budde@kbc-consultants.com, l.vanhattum@kbc-consultants.com, g.huber@kbc-consultants.com, l.jaeger@kbc-consultants.com, l.ehmcke@kbc-consultants.com, b.budde@kbc-consultants.com, l.michalek@kbc-consultants.com, f.molle@kbc-consultants.com, d.krause@kbc-consultants.com, j.wiesner@kbc-consultants.com, c.held@kbc-consultants.com, l.jendraszewski@kbc-consultants.com, n.lauer-neff@kbc-consultants.com, m.perbix@kbc-consultants.com, j.dowling@kbc-consultants.com, c.v.unruh@kbc-consultants.com, karriere@kbc-consultants.com, f.anzinger@kbc-consultants.com, m.betz@kbc-consultants.com, s.aydin@kbc-consultants.com, j.v.trott@kbc-consultants.com, f.fuchs@kbc-consultants.com, f.scherzinger@kbc-consultants.com, d.zyulyamov@kbc-consultants.com, f.schaub@kbc-consultants.com, info@kbc-consultants.com, j.le.claire@kbc-consultants.com, t.gaub@kbc-consultants.com, l.fahrmeier@kbc-consultants.com, j.otto@kbc-consultants.com, g.kuehn@kbc-consultants.com, m.klee@kbc-consultants.com, n.massari@kbc-consultants.com, l.kazander@kbc-consultants.com, p.berger@kbc-consultants.com, f.feuerbach@kbc-consultants.com, s.kemeny@kbc-consultants.com, o.siebe@kbc-consultants.com, m.hein@kbc-consultants.com, a.lackerschmid@kbc-consultants.com, p.staffen@kbc-consultants.com, pr@kbc-consultants.com, j.isele@kbc-consultants.com, m.ganter@kbc-consultants.com",valid,,,new
+2026-12-06,BLeap Digital,https://bleapdigital.us,"neeraj@bleapdigital.com, info@bleapdigital.com","neeraj@bleapdigital.com, info@bleapdigital.com",valid,(972) 904-0018,,emailed
+2026-12-06,Thrive PR + Marketing,https://www.thrivepublicrelations.com,kellykirkendollthriveprmarketing@thrivepublicrelations.com,kellykirkendollthriveprmarketing@thrivepublicrelations.com,valid,,,emailed
+2026-12-07,Baltimore Lead Generation,https://baltimoreleadgeneration.com,"info.biroq@gmail.com, info@blg.com, info@biroqconsulting.com","info.biroq@gmail.com, info@blg.com",valid,(202) 929-0560,,emailed
+2026-12-07,24seven Leads,https://24sevenleads.de,info@24sevenleads.de,info@24sevenleads.de,catch_all,4369365,,emailed
+2026-12-07,Synter,https://synterai.com,"alex@company.com, joel@synterai.com, security@synterai.com, john@company.com, privacy@synterai.com","joel@synterai.com, security@synterai.com, privacy@synterai.com",valid,,,emailed
+2026-12-07,Batten & Company – die führende strategische Unternehmensberatung,https://www.batten-company.com,mail@batten-company.com,mail@batten-company.com,valid,,,emailed
+2026-12-07,UMSATZGURUS,https://umsatzgurus.de,"name@unternehmen.de, hello@umsatzgurus.de",hello@umsatzgurus.de,valid,5425773,,emailed
+2026-12-07,WirtschaftsWoche: Das fÃ¼hrende Wirtschaftsmagazin | WiWo,https://www.wiwo.de,kundenservice@wiwo.de,kundenservice@wiwo.de,catch_all,,,emailed
+2026-12-07,KBC,https://kbc-consultants.com,"m.oezkarabacak@kbc-consultants.com, c.braun@kbc-consultants.com, c.paetsch@kbc-consultants.com, j.schmid@kbc-consultants.com, l.beer@kbc-consultants.com, s.altmann@kbc-consultants.com, m.neidhardt@kbc-consultants.com, m.toews@kbc-consultants.com, t.kirchhoff@kbc-consultants.com, o.fischer@kbc-consultants.com, n.v.splenyi@kbc-consultants.com, v.gradl@kbc-consultants.com, d.heringerherkner@kbc-consultants.com, d.langer@kbc-consultants.com, m.blechmann@kbc-consultants.com, v.ilge@kbc-consultants.com, m.stingl@kbc-consultants.com, y.lederer@kbc-consultants.com, j.jansky@kbc-consultants.com, j.dexheimer@kbc-consultants.com, s.knosp@kbc-consultants.com, v.stumpf@kbc-consultants.com, d.zeranski@kbc-consultants.com, l.roemer@kbc-consultants.com, y.orschiedt@kbc-consultants.com, t.wuetherich@kbc-consultants.com, t.budde@kbc-consultants.com, l.vanhattum@kbc-consultants.com, g.huber@kbc-consultants.com, l.jaeger@kbc-consultants.com, l.ehmcke@kbc-consultants.com, b.budde@kbc-consultants.com, l.michalek@kbc-consultants.com, f.molle@kbc-consultants.com, d.krause@kbc-consultants.com, j.wiesner@kbc-consultants.com, c.held@kbc-consultants.com, l.jendraszewski@kbc-consultants.com, n.lauer-neff@kbc-consultants.com, m.perbix@kbc-consultants.com, j.dowling@kbc-consultants.com, c.v.unruh@kbc-consultants.com, karriere@kbc-consultants.com, f.anzinger@kbc-consultants.com, m.betz@kbc-consultants.com, s.aydin@kbc-consultants.com, j.v.trott@kbc-consultants.com, f.fuchs@kbc-consultants.com, f.scherzinger@kbc-consultants.com, d.zyulyamov@kbc-consultants.com, f.schaub@kbc-consultants.com, info@kbc-consultants.com, j.le.claire@kbc-consultants.com, t.gaub@kbc-consultants.com, l.fahrmeier@kbc-consultants.com, j.otto@kbc-consultants.com, g.kuehn@kbc-consultants.com, m.klee@kbc-consultants.com, n.massari@kbc-consultants.com, l.kazander@kbc-consultants.com, p.berger@kbc-consultants.com, anfrage@kbc-consultants.com, f.feuerbach@kbc-consultants.com, s.kemeny@kbc-consultants.com, o.siebe@kbc-consultants.com, m.hein@kbc-consultants.com, a.lackerschmid@kbc-consultants.com, p.staffen@kbc-consultants.com, pr@kbc-consultants.com, j.isele@kbc-consultants.com, m.ganter@kbc-consultants.com","m.oezkarabacak@kbc-consultants.com, c.braun@kbc-consultants.com, c.paetsch@kbc-consultants.com, l.beer@kbc-consultants.com, s.altmann@kbc-consultants.com, m.neidhardt@kbc-consultants.com, m.toews@kbc-consultants.com, t.kirchhoff@kbc-consultants.com, o.fischer@kbc-consultants.com, n.v.splenyi@kbc-consultants.com, v.gradl@kbc-consultants.com, d.heringerherkner@kbc-consultants.com, d.langer@kbc-consultants.com, m.blechmann@kbc-consultants.com, v.ilge@kbc-consultants.com, m.stingl@kbc-consultants.com, y.lederer@kbc-consultants.com, j.jansky@kbc-consultants.com, j.dexheimer@kbc-consultants.com, s.knosp@kbc-consultants.com, v.stumpf@kbc-consultants.com, d.zeranski@kbc-consultants.com, l.roemer@kbc-consultants.com, y.orschiedt@kbc-consultants.com, t.wuetherich@kbc-consultants.com, t.budde@kbc-consultants.com, l.vanhattum@kbc-consultants.com, g.huber@kbc-consultants.com, l.jaeger@kbc-consultants.com, l.ehmcke@kbc-consultants.com, b.budde@kbc-consultants.com, l.michalek@kbc-consultants.com, f.molle@kbc-consultants.com, d.krause@kbc-consultants.com, j.wiesner@kbc-consultants.com, c.held@kbc-consultants.com, l.jendraszewski@kbc-consultants.com, n.lauer-neff@kbc-consultants.com, m.perbix@kbc-consultants.com, j.dowling@kbc-consultants.com, c.v.unruh@kbc-consultants.com, karriere@kbc-consultants.com, f.anzinger@kbc-consultants.com, m.betz@kbc-consultants.com, s.aydin@kbc-consultants.com, j.v.trott@kbc-consultants.com, f.fuchs@kbc-consultants.com, f.scherzinger@kbc-consultants.com, d.zyulyamov@kbc-consultants.com, f.schaub@kbc-consultants.com, info@kbc-consultants.com, j.le.claire@kbc-consultants.com, t.gaub@kbc-consultants.com, l.fahrmeier@kbc-consultants.com, j.otto@kbc-consultants.com, g.kuehn@kbc-consultants.com, m.klee@kbc-consultants.com, n.massari@kbc-consultants.com, l.kazander@kbc-consultants.com, p.berger@kbc-consultants.com, f.feuerbach@kbc-consultants.com, s.kemeny@kbc-consultants.com, o.siebe@kbc-consultants.com, m.hein@kbc-consultants.com, a.lackerschmid@kbc-consultants.com, p.staffen@kbc-consultants.com, pr@kbc-consultants.com, j.isele@kbc-consultants.com, m.ganter@kbc-consultants.com",valid,,,emailed
 2026-12-07,Webdesign Agentur Düsseldorf,https://webdesign-duesseldorf.net,info@webdesign-duesseldorf.net,,unverified,8197413,,new
-2026-12-08,TrustAnalytica,https://trustanalytica.org,support@trustanalytica.com,support@trustanalytica.com,valid,,,new
+2026-12-08,TrustAnalytica,https://trustanalytica.org,support@trustanalytica.com,support@trustanalytica.com,valid,,,emailed
 2026-12-08,Brand Captain,https://thebrandcaptain.com,you@company.com,,unverified,,,new
-2026-12-08,"Web Design, Marketing Strategy and SEO Agency | Albuquerque & Santa Fe, New Mexico",https://xynergy.com,"design@xynergy.com, sales@xynergy.com","design@xynergy.com, sales@xynergy.com",catch_all,888.996.3749,,new
-2026-12-09,Anytime Digital Marketing,https://anytimedigitalmarketing.com,info@anytimedigitalmarketing.com,info@anytimedigitalmarketing.com,valid,1-866-701-1668,,new
-2026-12-09,QliqQliq,https://masterseo.ca,contact@qliqqliq.com,contact@qliqqliq.com,catch_all,647-625-6551,,new
-2026-12-09,Nurawa Web Agency,https://www.nurawa.com,"info@nurawa.com, info@nurawa.ca",info@nurawa.com,catch_all,,,new
+2026-12-08,"Web Design, Marketing Strategy and SEO Agency | Albuquerque & Santa Fe, New Mexico",https://xynergy.com,"design@xynergy.com, sales@xynergy.com","design@xynergy.com, sales@xynergy.com",catch_all,888.996.3749,,emailed
+2026-12-09,Anytime Digital Marketing,https://anytimedigitalmarketing.com,info@anytimedigitalmarketing.com,info@anytimedigitalmarketing.com,valid,1-866-701-1668,,emailed
+2026-12-09,QliqQliq,https://masterseo.ca,contact@qliqqliq.com,contact@qliqqliq.com,catch_all,647-625-6551,,emailed
+2026-12-09,Nurawa Web Agency,https://www.nurawa.com,"info@nurawa.com, info@nurawa.ca",info@nurawa.com,catch_all,,,emailed
+2026-12-10,"SEO Runway — AI-Powered Marketing Management for SEO, GEO, Local SEO, Google Ads & Social",https://seorunway.com,connect@seorunway.com,,invalid,,,new
+2026-12-11,PPC Rankings,https://ppcrankings.com,contact@ppcrankings.com,,invalid,,,new
+2026-12-11,The Social Ginger,https://www.thesocialginger.com,hello@thesocialginger.com,hello@thesocialginger.com,valid,804-630-0003,,new
