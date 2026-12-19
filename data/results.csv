@@ -9446,3 +9446,6 @@ Date,Business Name,Website,Emails,Verified Emails,Verification Status,Phone,Coun
 2026-12-18,ClickSmith,https://www.clicksmith.com.au,"you@business.com.au, discover@clicksmith.com.au",,unverified,,,new
 2026-12-18,Wollongong Business Advisers,https://www.wbadvisers.com.au,"user@domain.com, hello@wbadvisers.com.au","user@domain.com, hello@wbadvisers.com.au",catch_all,,,new
 2026-12-18,WiredCoÂ® â Award-winning Brandformance Marketing Agency,https://www.wiredco.com.au,"hello@hello.com, hello@wiredco.com.au",hello@wiredco.com.au,valid,,,new
+2026-12-19,GetBrent,https://www.getbrent.co.uk,"you@example.co.uk, hello@getbrent.co.uk",hello@getbrent.co.uk,catch_all,,,new
+2026-12-19,Reedsy,https://reedsy.com,service@reedsy.com,service@reedsy.com,catch_all,,,new
+2026-12-19,Creative Locker,https://creativelocker.co.uk,"info@creativelocker.co.uk, jane@example.co.uk",info@creativelocker.co.uk,valid,388 2100,,new
