@@ -9449,3 +9449,7 @@ Date,Business Name,Website,Emails,Verified Emails,Verification Status,Phone,Coun
 2026-12-19,GetBrent,https://www.getbrent.co.uk,"you@example.co.uk, hello@getbrent.co.uk",hello@getbrent.co.uk,catch_all,,,new
 2026-12-19,Reedsy,https://reedsy.com,service@reedsy.com,service@reedsy.com,catch_all,,,new
 2026-12-19,Creative Locker,https://creativelocker.co.uk,"info@creativelocker.co.uk, jane@example.co.uk",info@creativelocker.co.uk,valid,388 2100,,new
+2026-12-19,Cotswold PR,https://www.cotswoldpr.com,"hello@cotswoldpr.com, info@cotswolds-nl.org.uk",,invalid,,,new
+2026-12-19,Thomas Design,https://www.thomas-design.co.uk,"info@thomas-design.co.uk, you@yourcompany.co.uk",,unverified,792 8256,,new
+2026-12-19,Velocity Web,https://www.velocityweb.co.uk,"hello@example.co.uk, hello@velocityweb.co.uk",hello@velocityweb.co.uk,valid,392 2408,,new
+2026-12-19,Storm Consultancy - Your Digital Technology Agency,https://stormconsultancy.co.uk,"david@stormconsultancy.co.uk, hello@stormconsultancy.co.uk, alice@stormconsultancy.co.uk","david@stormconsultancy.co.uk, hello@stormconsultancy.co.uk, alice@stormconsultancy.co.uk",catch_all,225 5805,,new
