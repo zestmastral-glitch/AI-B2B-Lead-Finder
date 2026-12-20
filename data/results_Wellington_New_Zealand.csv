@@ -1,15 +1,13 @@
 Date,Business Name,Website,Emails,Verified Emails,Verification Status,Phone,Country,Status
-2026-08-13,AAMAX – AI-Powered Web Development & Digital Marketing Services,https://aamax.co,info@aamax.co,,unverified,,,new
-2026-09-07,Fahrenheit Digital,https://fahrenheit.co.nz,hello@fahrenheit.co.nz,,unverified,,,new
-2026-09-07,PS/digital,https://psdigital.co.nz,"rich@psdigital.co.nz, richard@psdigital.co.nz, phoebe@psdigital.co.nz","richard@psdigital.co.nz, phoebe@psdigital.co.nz",valid,974 9198,,new
-2026-10-05,Summit Creative,https://summitcreative.nz,hello@summitcreative.nz,,unverified,493 1986,,new
-2026-08-14,My Company,https://thewebcompany.digital,partners@thewebco.co.nz,partners@thewebco.co.nz,catch_all,,,emailed
+2026-09-07,PS/digital,https://psdigital.co.nz,"rich@psdigital.co.nz, richard@psdigital.co.nz, phoebe@psdigital.co.nz","richard@psdigital.co.nz, phoebe@psdigital.co.nz",valid,974 9198,,emailed
+2026-08-30,RevenueBase | B2B Data Infrastructure to Grow Your Business,https://revenuebase.ai,sales@revenuebase.ai,sales@revenuebase.ai,catch_all,,,emailed
+2026-08-13,REVERB | Full Service Marketing,https://reverbico.com,david@reverbico.com,david@reverbico.com,catch_all,+1 507-923-6723,,emailed
 2026-08-14,Ultimate Web Designs Limited,https://ultimatewebdesigns.co.nz,info@ultimatewebdesigns.co.nz,info@ultimatewebdesigns.co.nz,valid,6421791,,emailed
-2026-09-07,Websense Development,https://websensedevelopment.co.nz,info@websensedevelopment.co.nz,,invalid,,,new
-2026-10-05,Webstruxure,https://webstruxure.co.nz,hello@webstruxure.co.nz,hello@webstruxure.co.nz,valid,,,new
-2026-08-20,"Catch Design | Digital Agency in Auckland & Wellington, NZ",https://www.catchdesign.co.nz,hello@catchdesign.co.nz,,unverified,390 2637,,new
-2026-10-05,PEAK TECH,https://www.peaktech.co.nz,"hello@peaktech.co.nz, you@company.com",hello@peaktech.co.nz,valid,400 5432,,new
-2026-09-07,Somar Digital Agency Wellington NZ,https://www.somar.co.nz,hello@somar.co.nz,hello@somar.co.nz,catch_all,385 1075,,new
-2026-08-20,Top Reviews New Zealand,https://www.topnzreview.com,support@topreviews.co.nz,,unverified,,,new
-2026-10-05,Creative Studio New Zealand | What IF Web,https://www.whatifweb.co.nz,"isaac@whatifweb.co.nz, hello@company.com",isaac@whatifweb.co.nz,valid,210 839 6041,,new
-2026-09-07,Wonderlab,https://www.wonderlab.co.nz,hello@wonderlab.co.nz,hello@wonderlab.co.nz,catch_all,9429037251,,new
+2026-12-19,Unicorns,https://unicorns.co.nz,"you@yourbusiness.co.nz, hello@unicorns.co.nz",,unverified,,,new
+2026-09-16,ValueHub,https://valuehub.co.nz,office@valuehub.co.nz,,invalid,,,new
+2026-10-05,Webstruxure,https://webstruxure.co.nz,hello@webstruxure.co.nz,hello@webstruxure.co.nz,valid,,,emailed
+2026-12-20,Psychoactive Studios,https://www.psychoactive.co.nz,hello@psychoactive.co.nz,hello@psychoactive.co.nz,catch_all,,,new
+2026-12-20,Spiral Compute,https://www.spiralcompute.co.nz,hello@spiralcompute.co.nz,,invalid,9429051849,,new
+2026-09-07,"Springload Te Pipītanga – Digital agency – Wellington, New Zealand",https://www.springload.co.nz,hello@springload.co.nz,hello@springload.co.nz,valid,801 8205,,emailed
+2026-12-20,www.tbd.co.nz,https://www.tbd.co.nz,"andrewe@tbd.co.nz, james@tbd.co.nz, basil@tbd.co.nz, hero@tbd.co.nz, lyshew@tbd.co.nz, johns@tbd.co.nz, olgaw@tbd.co.nz, meenap@tbd.co.nz",,invalid,,,new
+2026-09-07,Wonderlab,https://www.wonderlab.co.nz,hello@wonderlab.co.nz,hello@wonderlab.co.nz,catch_all,9429037251,,emailed
